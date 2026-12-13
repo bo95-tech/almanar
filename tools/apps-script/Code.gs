@@ -29,6 +29,8 @@ var CONFIG = {
 var ATTEMPT_HEADERS = [
   'الوقت',
   'الاسم',
+  'الفصل',
+  'المجمع',
   'البريد',
   'رقم النموذج',
   'عنوان النموذج',
@@ -130,6 +132,8 @@ function appendAttempt_(attempt) {
     var row = [
       new Date(),
       attempt.name || '',
+      attempt.section || '',
+      attempt.group || '',
       attempt.email || '',
       String(attempt.modelId || ''),
       attempt.modelTitle || '',

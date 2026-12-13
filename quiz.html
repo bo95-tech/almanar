@@ -192,8 +192,8 @@
           <section class="quiz-card" id="quizStart" hidden aria-labelledby="startTitle">
             <h2 id="startTitle">ابدأ النموذج</h2>
             <p class="quiz-lead">
-              اكتب اسمك الكامل قبل السؤال الأول. يُحفظ تقدّمك على هذا الجهاز، فإذا أغلقت الصفحة أو
-              حدّثتها تعود إلى السؤال الذي توقّفت عنده.
+              اكتب اسمك الكامل وفصلك والمجمع قبل السؤال الأول. يُحفظ تقدّمك على هذا الجهاز، فإذا
+              أغلقت الصفحة أو حدّثتها تعود إلى السؤال الذي توقّفت عنده.
             </p>
 
             <div class="quiz-signin" id="googleSignIn" hidden>
@@ -210,10 +210,31 @@
                 name="studentName"
                 type="text"
                 autocomplete="name"
-                enterkeyhint="go"
+                enterkeyhint="next"
                 placeholder="مثال: عبدالله محمد"
                 required
               />
+
+              <label for="studentSection">الفصل</label>
+              <input
+                id="studentSection"
+                name="studentSection"
+                type="text"
+                enterkeyhint="next"
+                placeholder="مثال: ثالث ثانوي — أ"
+                required
+              />
+
+              <label for="studentGroup">المجمع</label>
+              <input
+                id="studentGroup"
+                name="studentGroup"
+                type="text"
+                enterkeyhint="go"
+                placeholder="مثال: مجمع الرياض — الشمال"
+                required
+              />
+
               <p class="quiz-error" id="nameError" hidden></p>
               <div class="quiz-actions">
                 <button type="submit" class="btn btn--primary">

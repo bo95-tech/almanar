@@ -206,6 +206,8 @@ function newAttempt(student) {
     modelTitle: state.model.title,
     studentId: student.id,
     name: student.name,
+    section: student.section ?? null,
+    group: student.group ?? null,
     email: student.email ?? null,
     provider: student.provider,
     answers: {},
@@ -328,9 +330,13 @@ function resultMessage() {
 
   const head = [
     name || 'طالب',
+    state.attempt?.section || '',
+    state.attempt?.group || '',
     state.model.title,
     grade ? `${grade.score} من ${grade.total}` : 'مراجعة ذاتية (لا مفتاح لهذا النموذج)',
-  ].join(' · ');
+  ]
+    .filter(Boolean)
+    .join(' · ');
 
   const lines = [head];
   const wrong = grade ? grade.wrong : [];
@@ -498,19 +504,30 @@ function renderFinish() {
 
 function startAttempt(event) {
   event?.preventDefault();
-  const name = ui.nameInput.value.replace(/\s+/g, ' ').trim();
-  if (name.length < 3) {
+  const clean = (input) => input.value.replace(/\s+/g, ' ').trim();
+  const name = clean(ui.nameInput);
+  const section = clean(ui.sectionInput);
+  const group = clean(ui.groupInput);
+
+  const missing = !name || name.length < 3
+    ? [ui.nameInput, 'اكتب اسمك الكامل قبل أن تبدأ.']
+    : !section
+      ? [ui.sectionInput, 'اكتب فصلك قبل أن تبدأ.']
+      : !group
+        ? [ui.groupInput, 'اكتب المجمع قبل أن تبدأ.']
+        : null;
+  if (missing) {
     ui.nameError.hidden = false;
-    ui.nameError.textContent = 'اكتب اسمك الكامل قبل أن تبدأ.';
-    ui.nameInput.focus();
+    ui.nameError.textContent = missing[1];
+    missing[0].focus();
     return;
   }
   ui.nameError.hidden = true;
 
   const previous = state.attempt;
   const student = state.student
-    ? Student.save({ ...state.student, name })
-    : Student.save({ id: Student.deviceId(), name, provider: 'local' });
+    ? Student.save({ ...state.student, name, section, group })
+    : Student.save({ id: Student.deviceId(), name, section, group, provider: 'local' });
   state.student = student;
 
   // Keep the answers of the same student on the same model; a different name on
@@ -519,6 +536,8 @@ function startAttempt(event) {
     state.attempt = previous;
     state.attempt.studentId = student.id;
     state.attempt.name = name;
+    state.attempt.section = section;
+    state.attempt.group = group;
   } else {
     Attempts.clear(student.id, state.model.id);
     state.attempt = newAttempt(student);
@@ -552,6 +571,8 @@ async function finishAttempt() {
   }
   Results.add({
     name: state.attempt.name || '',
+    section: state.attempt.section || '',
+    group: state.attempt.group || '',
     modelId: state.model.id,
     modelTitle: state.model.title,
     finishedAt: state.attempt.finishedAt,
@@ -645,6 +666,8 @@ function bind() {
     finish: $('#quizFinish'),
   };
   ui.nameInput = $('#studentName');
+  ui.sectionInput = $('#studentSection');
+  ui.groupInput = $('#studentGroup');
   ui.nameError = $('#nameError');
   ui.resumeNote = $('#resumeNote');
   ui.signed = $('#signedIn');

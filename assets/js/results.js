@@ -54,7 +54,7 @@ if (!rows.length) {
       const wrongCount = Array.isArray(row.wrong) ? row.wrong.length : 0;
       const graded = row.score !== null && row.score !== undefined;
       meta.textContent = [
-        row.name ? row.name : '',
+        [row.name, row.section, row.group].filter(Boolean).join(' · '),
         formatDate(row.finishedAt),
         score,
         graded ? (wrongCount ? `${wrongCount} خطأ` : 'لا أخطاء') : '',

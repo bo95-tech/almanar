@@ -1,0 +1,116 @@
+/* ==========================================================================
+   Admin — لوحة النتائج
+   ========================================================================== */
+
+.admin-filters {
+  display: grid;
+  gap: var(--sp-3);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 720px) {
+  .admin-filters {
+    grid-template-columns: 2fr 1fr auto;
+    align-items: end;
+  }
+}
+
+.admin-count {
+  color: var(--ink-3);
+  font-size: var(--fs-sm);
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+  min-width: 720px;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: start;
+  padding: 0.6em 0.7em;
+  border-block-end: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.admin-table th {
+  background: var(--surface-2);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-row:hover {
+  background: var(--accent-soft);
+}
+
+.admin-detail {
+  background: var(--surface-2);
+}
+
+.admin-detail__body {
+  display: grid;
+  gap: 0.35em;
+  padding: 0.4em 0;
+}
+
+.admin-line {
+  line-height: var(--lh-snug);
+  padding-inline-start: 0.6em;
+  border-inline-start: 3px solid var(--border-strong);
+}
+
+.admin-line[data-mark='wrong'] {
+  border-inline-start-color: #a3231b;
+}
+
+.admin-line[data-mark='right'] {
+  border-inline-start-color: #1f7a4d;
+}
+
+.admin-keys {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.admin-q {
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--sp-3);
+  display: grid;
+  gap: 0.4em;
+}
+
+.admin-q legend {
+  font-weight: 600;
+  padding-inline: 0.3em;
+}
+
+.admin-opt {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.3em 0;
+}
+
+.quiz-field select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  padding: 0.6em 0.8em;
+  width: 100%;
+}
+
+[data-kind='error'] {
+  color: #a3231b;
+  border-inline-start-color: #a3231b;
+}

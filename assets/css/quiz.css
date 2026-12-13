@@ -314,3 +314,27 @@
     justify-content: center;
   }
 }
+
+/* ---- graded verdict (the Sheet marked this attempt) --------------------- */
+.quiz-row__verdict {
+  justify-self: start;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  border-radius: 99px;
+  padding: 0.3em 0.9em;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+}
+
+.quiz-row__verdict[data-mark='right'] {
+  border-color: #1f7a4d;
+  background: #e7f5ee;
+  color: #14512f;
+}
+
+.quiz-row__verdict[data-mark='wrong'] {
+  border-color: #a3231b;
+  background: #fdeceb;
+  color: #7c1a14;
+}

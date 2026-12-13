@@ -64,20 +64,89 @@ const Remote = {
   get enabled() {
     return Boolean(CONFIG.sheetEndpoint);
   },
-  /** Fire-and-forget: a failed post never blocks the student. */
-  push(attempt) {
+
+  /** A finished attempt is queued first, so a failed post can never lose it. */
+  queue(attempt) {
     if (!this.enabled) return;
-    safe(() => {
-      fetch(CONFIG.sheetEndpoint, {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify(attempt),
-        keepalive: true,
-      });
+    const pending = readJSON(`${NS}:queue`, []);
+    const id = `${attempt.studentId}:${attempt.modelId}:${attempt.finishedAt}`;
+    if (pending.some((item) => item.id === id)) return;
+    pending.push({ id, attempt });
+    writeJSON(`${NS}:queue`, pending);
+  },
+
+  /** Send everything queued; whatever fails stays queued for the next visit. */
+  async flush() {
+    if (!this.enabled) return 0;
+    const pending = readJSON(`${NS}:queue`, []);
+    if (!pending.length) return 0;
+    const left = [];
+    for (const item of pending) {
+      const sent = await this.post({ kind: 'attempt', token: CONFIG.ingestToken, attempt: item.attempt });
+      if (!sent) left.push(item);
+    }
+    writeJSON(`${NS}:queue`, left);
+    return pending.length - left.length;
+  },
+
+  post(payload) {
+    return new Promise((resolve) => {
+      try {
+        // text/plain keeps it a simple request; Apps Script answers without CORS
+        // headers, so an opaque response that resolves means "sent".
+        fetch(CONFIG.sheetEndpoint, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload),
+          keepalive: true,
+        }).then(
+          () => resolve(true),
+          () => resolve(false),
+        );
+      } catch {
+        resolve(false);
+      }
     });
   },
+
+  /** Grading is asked of the Sheet, so the key never reaches this page. */
+  grade(modelId, answers, total) {
+    if (!this.enabled) return Promise.resolve(null);
+    const url =
+      `${CONFIG.sheetEndpoint}?mode=grade&token=${encodeURIComponent(CONFIG.ingestToken)}` +
+      `&model=${encodeURIComponent(modelId)}&answers=${encodeURIComponent(JSON.stringify(answers))}` +
+      `&total=${encodeURIComponent(total)}`;
+    return jsonp(url).catch(() => null);
+  },
 };
+
+/** JSONP: the endpoint is cross-origin and answers with a callback when asked. */
+function jsonp(url) {
+  return new Promise((resolve, reject) => {
+    const name = `almanarCb${Math.random().toString(36).slice(2)}`;
+    const script = document.createElement('script');
+    const cleanup = () => {
+      delete window[name];
+      script.remove();
+      clearTimeout(timer);
+    };
+    const timer = setTimeout(() => {
+      cleanup();
+      reject(new Error('timeout'));
+    }, 9000);
+    window[name] = (data) => {
+      cleanup();
+      resolve(data);
+    };
+    script.onerror = () => {
+      cleanup();
+      reject(new Error('jsonp'));
+    };
+    script.src = `${url}&callback=${name}`;
+    document.head.append(script);
+  });
+}
 
 const Attempts = {
   key(studentId, modelId) {
@@ -231,6 +300,8 @@ function renderFinish() {
   const questions = state.model.questions;
   const answers = state.attempt.answers;
   const marks = state.attempt.selfMarks;
+  const grade = state.grade;
+  const wrong = new Set((grade?.wrong ?? []).map((n) => Number(n) - 1));
 
   ui.summary.replaceChildren(
     ...questions.map((question, index) => {
@@ -239,7 +310,6 @@ function renderFinish() {
 
       const q = document.createElement('p');
       q.className = 'quiz-row__q';
-      // The question text already carries its number («1) ثوب : جسم»).
       q.textContent = question.q;
 
       const answer = document.createElement('p');
@@ -249,6 +319,18 @@ function renderFinish() {
       const strong = document.createElement('b');
       strong.textContent = chosen === undefined ? 'لم تُجب' : question.o[chosen];
       answer.append(strong);
+
+      row.append(q, answer);
+
+      if (grade) {
+        const verdict = document.createElement('p');
+        verdict.className = 'quiz-row__verdict';
+        const isWrong = wrong.has(index);
+        verdict.dataset.mark = isWrong ? 'wrong' : 'right';
+        verdict.textContent = chosen === undefined ? 'بلا إجابة' : isWrong ? 'خطأ' : 'صحيح';
+        row.append(verdict);
+        return row;
+      }
 
       const markRow = document.createElement('div');
       markRow.className = 'quiz-row__mark';
@@ -275,17 +357,29 @@ function renderFinish() {
         markRow.append(button);
       }
 
-      row.append(q, answer, markRow);
+      row.append(markRow);
       return row;
     }),
   );
 
+  ui.note.hidden = false;
+  if (grade) {
+    ui.tally.innerHTML =
+      `درجتك من مفاتيح الأستاذ: <b>${grade.score}</b> من ${grade.total}` +
+      (grade.wrong?.length ? ` · الأسئلة الخطأ: ${grade.wrong.join('، ')}` : ' · لا أخطاء');
+    ui.note.textContent =
+      'صُحّح هذا النموذج على مفاتيح الإجابة المحفوظة عند الأستاذ، ولم يُحمّل المفتاح إلى هذه الصفحة.';
+    return;
+  }
+
   const values = Object.values(marks);
   const right = values.filter((v) => v === 'right').length;
-  const wrong = values.filter((v) => v === 'wrong').length;
-  const open = questions.length - right - wrong;
-  ui.tally.innerHTML = `تقييمك لنفسك: <b>${right}</b> صحيح · <b>${wrong}</b> خطأ · ${open} بلا حكم`;
-  show('finish');
+  const incorrect = values.filter((v) => v === 'wrong').length;
+  const open = questions.length - right - incorrect;
+  ui.tally.innerHTML = `تقييمك لنفسك: <b>${right}</b> صحيح · <b>${incorrect}</b> خطأ · ${open} بلا حكم`;
+  ui.note.textContent = Remote.enabled
+    ? 'لم تُحفظ مفاتيح لهذا النموذج عند الأستاذ بعد، فلا يحسب الموقع درجة من عنده. تقييمك هنا لنفسك، والدرجة النهائية من الأستاذ.'
+    : 'الموقع لا يحمل مفتاح الإجابة: هذه النماذج ليست اختبارات مصحّحة آليًا. تقييمك هنا لنفسك، والدرجة النهائية من الأستاذ.';
 }
 
 /* -------------------------------------------------------------------------- */
@@ -326,10 +420,24 @@ function startAttempt(event) {
   renderQuestion();
 }
 
-function finishAttempt() {
+async function finishAttempt() {
   state.attempt.finishedAt = state.attempt.finishedAt || new Date().toISOString();
   save();
-  Remote.push(state.attempt);
+
+  // Queued before anything goes over the network: a dead connection or a
+  // closed tab cannot lose the attempt, and the next visit retries it.
+  Remote.queue(state.attempt);
+  ui.tally.textContent = 'جارٍ إرسال النتيجة…';
+
+  await Remote.flush();
+  const grade = await Remote.grade(state.model.id, state.attempt.answers, state.model.questions.length);
+  state.grade = grade && grade.graded ? grade : null;
+  if (state.grade) {
+    state.attempt.score = state.grade.score;
+    save();
+    Remote.queue(state.attempt);
+    await Remote.flush();
+  }
   renderFinish();
 }
 
@@ -431,6 +539,7 @@ function bind() {
   ui.finishBtn = $('#finishBtn');
   ui.summary = $('#summary');
   ui.tally = $('#tally');
+  ui.note = $('#quizNote');
 
   $('#startForm').addEventListener('submit', startAttempt);
   ui.prevBtn.addEventListener('click', () => {
@@ -464,6 +573,7 @@ async function boot() {
 
   document.title = `${state.model.title} — المنار`;
   renderHead();
+  safe(() => Remote.flush());
   mountGoogleSignIn();
 
   if (state.student) {

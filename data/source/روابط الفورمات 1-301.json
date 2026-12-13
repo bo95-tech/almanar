@@ -1,0 +1,1983 @@
+{
+  "project": "تجميعات اللفظي — المنار",
+  "teacher": "الأستاذ محمد داود",
+  "password": "2030",
+  "questions_per_form": 13,
+  "count": 316,
+  "generated": "2026-11-23",
+  "note": "كل فورم: صفحة أولى فيها كلمة المرور + الاسم والفصل والمجمع، ثم صفحة الأسئلة. الفورمات منشورة وتستقبل الردود. تحديث 2026-11-23: 61 قسمًا استُبدلت نماذجها بنسخها المعدّلة من «الأقسام الأكثر تكرارا» (القديمة في فولدر «قديم» على الدرايف)، وأُضيفت الأقسام 302–316. السجل الذي يختلف عدد أسئلته عن questions_per_form يحمل «questions».",
+  "forms": [
+    {
+      "section": 1,
+      "title": "الزلازل والسكري",
+      "short": "https://forms.gle/2maGvUAhjCxoqJPW7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeoCw1OvmMBbclbIBu0Sn6wa8bSK8cTNYoPDwAk7yTdVZHWgA/viewform"
+    },
+    {
+      "section": 2,
+      "title": "الاحتكاك والنجاح",
+      "short": "https://forms.gle/k9yRkvP5EsEXrRiY6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfvJ97GT2KHfvVhgLt47ABTtrsrOK3tyj2L4JBgq-L0-Ss4cQ/viewform"
+    },
+    {
+      "section": 3,
+      "title": "الجمل والطحالب",
+      "short": "https://forms.gle/WmxaHfH2wiUQWCBfA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHY5j0Ucwx2En3fIxvD137YizLZoPVFJuOoN6wgny8k9ehag/viewform"
+    },
+    {
+      "section": 4,
+      "title": "فقراء بريطانيا وخطر داهم",
+      "short": "https://forms.gle/7inYd6PFcHzzrsqp8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSer9MV2VrBPSdYKF1QfnqvugbyVPTT0d0VL8HR-3x1Y3xN4qw/viewform"
+    },
+    {
+      "section": 5,
+      "title": "البصمة والحواس",
+      "short": "https://forms.gle/Gw8FwqYCHDqrxMp26",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdsuUFqn2K2SuIysCnCMjGrYJqRwkDIhH9PqkI2lJNYNGDXJw/viewform"
+    },
+    {
+      "section": 6,
+      "title": "ثقافة اليابان والفراغ",
+      "short": "https://forms.gle/h3sMThaqKNxazaj88",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc3PMeW2bD6JOM6Gmt3Ldxc3923CBj3jV_R8Ms4NhJGLyNjKw/viewform"
+    },
+    {
+      "section": 7,
+      "title": "النمل واحتضان الآباء",
+      "short": "https://forms.gle/KNyVcZXwwR2ZysNi8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf3Uale5pHx74rUH7OWPGFUfN33VvtM2Nus2im6PRzA7V7_Tg/viewform"
+    },
+    {
+      "section": 8,
+      "title": "الحب الأرعن والبكتيريا",
+      "short": "https://forms.gle/Wv1qbQLLBjfPDeYj9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2yrcCv6wb0y15aoI4capayKFuqAAjiHAISpUfSodAVuVUOA/viewform"
+    },
+    {
+      "section": 9,
+      "title": "القمر والطحالب",
+      "short": "https://forms.gle/8G7KQLRCMugKJkTg9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScpMbuvvzWKmtsNEx-3GYjfH5wQpWnudbzoS7NLLovKMo_VjA/viewform"
+    },
+    {
+      "section": 10,
+      "title": "التدرج والتغيير في خصائص المجتمعات",
+      "short": "https://forms.gle/zA1YuMbE87VzrAcc9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeLY-kAV6aYxF0fVNSxc60K50OFSzqPI_WgYkQgLNipqai-Xw/viewform"
+    },
+    {
+      "section": 11,
+      "title": "الحج والمواليد",
+      "short": "https://forms.gle/fpMLquEUionRRtfK8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScn-uxUuK0vIbM-Q-P9_C4LVbgOYGUo41JwF934BvFDKKmkyA/viewform"
+    },
+    {
+      "section": 12,
+      "title": "إنعدام الفقر والورق",
+      "short": "https://forms.gle/RYyveykoNqsxcVmK9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdu3JzGUXwWy6BgcdkEDVy0zHiYM96qb3TRnU9-jrpQ0y4_XA/viewform"
+    },
+    {
+      "section": 13,
+      "title": "الصابون وابن المقفع",
+      "short": "https://forms.gle/LcrbWT8fArqrWB1u5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd6z0S4bBp5wBfj8_Tynu-eR2jWbpUQ7b7NKA7bUObZ2FLJww/viewform"
+    },
+    {
+      "section": 14,
+      "title": "الأديب والماء المشبع",
+      "short": "https://forms.gle/KLCJoGfgBgFp9YYQ8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScMzuaFPC_ct8Fyfx0RIRB-9g-ZzDMez2vrfm0JJ2f2hvsg3Q/viewform"
+    },
+    {
+      "section": 15,
+      "title": "الإنزيمات والمماليك",
+      "short": "https://forms.gle/cAxKd1V1VBNeuXy17",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfB5WUTSWs_pHGL8hfxGv4soeez3RtPvXj-HTH1mpipyq7PVQ/viewform"
+    },
+    {
+      "section": 16,
+      "title": "لبن الشجر",
+      "short": "https://forms.gle/xyKeEGN2Mnw5D6Fj8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfAdyQ5SL1zjyM1D90XjGV2TL7FWTtVZMqXatHqNAGD2LKSgw/viewform"
+    },
+    {
+      "section": 17,
+      "title": "الغلاف الجوي والتنمية والنمو",
+      "short": "https://forms.gle/nERxvQFrFN7oQSeJ6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5j2DdP0XdeT_slTeT2v2XuxlxIp6lpQLrANVOt1tkOaw8FA/viewform"
+    },
+    {
+      "section": 18,
+      "title": "الأعراف المجتمعية",
+      "short": "https://forms.gle/xNeWoFvTLM65VMaN8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdh9CAjr22kBUq2wne62j30CMFLi73PSvCxYSCTsayAEzWFnw/viewform"
+    },
+    {
+      "section": 19,
+      "title": "آثار العفو ولحم الخنزير",
+      "short": "https://forms.gle/xECy8GmncuH7UJdE7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdW2-zX-HJM3z89_mzzfbcpPLvl8rbjcvP3wUHEyVijlCXYTQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 20,
+      "title": "التكرار والجمود",
+      "short": "https://forms.gle/5Bg8tQRb5zzPkq2Z7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf4usWUXiTHxQiXkn3m5ZAB3eQyq1sak-G-WUC3ZFpGTk-cEA/viewform"
+    },
+    {
+      "section": 21,
+      "title": "المماليك وعبدالله الأندلسي",
+      "short": "https://forms.gle/eQZdQHrmVsK5gABW8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdy1bYAIP2tkepiarvMrDEblKIuGVE1f_gzifXyimso61uQmg/viewform"
+    },
+    {
+      "section": 22,
+      "title": "الهلال والبحر الميت",
+      "short": "https://forms.gle/cn3U6HmvoT2D2ffG7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4C2zfWjOj4Nk-WObrbAm012_I2PMwfoNId1_z_tT4wnTRxw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 23,
+      "title": "سفيان الثوري",
+      "short": "https://forms.gle/VemhGpCNvhUshtXV9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd-Fa1S9t8ZvPiHDXs6Y0JSZ6zHW3kvPc5RvStEVc39hJcZSw/viewform"
+    },
+    {
+      "section": 24,
+      "title": "النفط وفيتامين (د)",
+      "short": "https://forms.gle/HkD5S7rc3dxG3EUZA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeoX7R1BQEs3QbC3iKwZUs4YSHmI3QfX8AGTD2i7sWilZgBHw/viewform"
+    },
+    {
+      "section": 25,
+      "title": "المدينة المنورة",
+      "short": "https://forms.gle/B8uJyZqy1h7q7aj96",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKTri0jYPU6tyHnEYAZTJ3RHPc91Eiv4GoHD_qb4b3HseCzg/viewform"
+    },
+    {
+      "section": 26,
+      "title": "المواد الدراسية والتنمية والنمو",
+      "short": "https://forms.gle/ystU2RsfKmyjVr6V6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5FdWYc1A1UVJ4kxJ4kw4GY8xcuuuFO7Ua3yNnqxQxKeyNpA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 27,
+      "title": "ربيع الحياة",
+      "short": "https://forms.gle/6aPpZj8MYwXu2Rjb6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4URkb-ccN65FGf4Kp3nzseu4pIHUNitbPafwb0-3Za05x_A/viewform"
+    },
+    {
+      "section": 28,
+      "title": "النمل ومعركة اليرموك",
+      "short": "https://forms.gle/5AkWzAhh8wCb3nau9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfPHFSwFvEigkOqdElizJPx48P1YhJcf7B8Qd38nPo5aQi9Fw/viewform"
+    },
+    {
+      "section": 29,
+      "title": "قضم الأظافر والفشل",
+      "short": "https://forms.gle/C6PEdUjKqkG7Qron9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSefoJdUqbor0Wsy3dUKhQYrrzgAv_ez3i7wKcnqg8LbUi0PmQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 30,
+      "title": "نهر الطفل والورق",
+      "short": "https://forms.gle/bWwtDdhADMvhj9pJ8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeA9K5Pwun7PQnhR-G_GoKdHpqYlAZ8JueLeajWG3Xx9HgvIg/viewform"
+    },
+    {
+      "section": 31,
+      "title": "التنمية والنمو والرضاعة",
+      "short": "https://forms.gle/BvQZGW4j8vJTjixS6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc3LfeTsOAILwFKnDus_FRKKfB1Dd2TkXNEj3fVCT6Bkf7uoA/viewform"
+    },
+    {
+      "section": 32,
+      "title": "كدر العيش",
+      "short": "https://forms.gle/UZQRzzfxL3DoV3Rb6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScmkcifufn89kVj6ntzFFGWIfBPnjeRwZgEAH0smJTXpxjEog/viewform"
+    },
+    {
+      "section": 33,
+      "title": "الجغرافيا الطبيعية والسمنة",
+      "short": "https://forms.gle/8C5VVf9z6r6nfbzt6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdTjSAc92boDptlKpswY45tg9MPE6ZIm1yK7TOQpClH-O-a3Q/viewform"
+    },
+    {
+      "section": 34,
+      "title": "النفط والشيخوخة في بريطانيا",
+      "short": "https://forms.gle/6siMxURQPGgR9mz98",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdPyVDT0dLFBV4Br6ByspFjnHuR9pwwWvlD45nMoIycRL-M_A/viewform"
+    },
+    {
+      "section": 35,
+      "title": "المدير والموظف",
+      "short": "https://forms.gle/AeLW2HCNZLtqffyZ6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2JyuTzMKqddWELcsDl_OPhK3pfiSqcczZquFk4etlgzZXgQ/viewform"
+    },
+    {
+      "section": 36,
+      "title": "المسك والزلازل",
+      "short": "https://forms.gle/tvkVqeAkkWBoQz7V7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfiY4d6UvM6CaKCPr-U-iS3h4aS_Eb7JOptg6P2v1v2p_39iw/viewform"
+    },
+    {
+      "section": 37,
+      "title": "الحجامة والوقت",
+      "short": "https://forms.gle/EvtTcDWSusnnHcXr6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeD1cyzBQwtw14QyvtgZ18Kj-OK7guzXOA4rfQY2vB23EylLQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 38,
+      "title": "الصفدي والتقاويم",
+      "short": "https://forms.gle/wkLaePkYZmHx8h87A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZrg8BB0jahmK371AcZXNfJibJx2smQeW26PhoHaZWq8kL6w/viewform"
+    },
+    {
+      "section": 39,
+      "title": "البطاطس",
+      "short": "https://forms.gle/5ktSrPegkdCLs1Qo9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScfpj9JriFy4NP4B_EAlcFo29FhLawhrjcMOdCzbCkr14OWdg/viewform"
+    },
+    {
+      "section": 40,
+      "title": "الابتسامة",
+      "short": "https://forms.gle/m5pndYkyd4JnV6FB8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfcjgC_mqoOFbXmuKHpvgioSjL-WmwXlz8eU1IoGxbmPfAOUQ/viewform"
+    },
+    {
+      "section": 41,
+      "title": "تنويع المحادثات ومحبة الناس",
+      "short": "https://forms.gle/1Uz2kmMiBzLgG61BA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScuftrZErvq3mCwMGL0d5Tftc6HEXlpkIJRwtLjCQusqDAlMQ/viewform"
+    },
+    {
+      "section": 42,
+      "title": "الجدري وقياس الرأي العام",
+      "short": "https://forms.gle/aZBtD1F19hqfgzHQ7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeb28CPUuBgQYK4ESDnT9zzsizcVvTd_OqVR6Ea9CxgTr3m8Q/viewform"
+    },
+    {
+      "section": 43,
+      "title": "المزارع",
+      "short": "https://forms.gle/xuk7pGGUipGctJoD8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeDGjcuW77d2Ncn3xmpp0lgbTD3VfJPpEtNI4n76caT3-5sWQ/viewform"
+    },
+    {
+      "section": 44,
+      "title": "الهدية والتقاويم",
+      "short": "https://forms.gle/Hi8rRJnbeMSZjtZVA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfStrSkuqPK59I8ZZFxowYwL88rCWKrjOFlLmegZN_clo9-Qg/viewform"
+    },
+    {
+      "section": 45,
+      "title": "ثوب الصديق ودروس الحياة",
+      "short": "https://forms.gle/m8G8FPHyRM7sp9CAA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScasm4V-sNx7ibcvPNNJ3m22YyBVxFNZ2JOj65tLclne9ul6w/viewform"
+    },
+    {
+      "section": 46,
+      "title": "الغواصة الروسية والمنتديات",
+      "short": "https://forms.gle/ZCnvkikuFFVHTpvz5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSctsfKtOdzGV5OAxJvFsn3mdCdE4u022CFu_1P3OKpKm0lgZQ/viewform"
+    },
+    {
+      "section": 47,
+      "title": "سلم النجاح",
+      "short": "https://forms.gle/UzwfHbuKHHAHfHKj6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf6oAlGJ-LtBH5lddqF_aGLUVTkWY4xPDsGKxL-88pJxs0RxA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 48,
+      "title": "الأكسجين والواقع الافتراضي",
+      "short": "https://forms.gle/y6usZj3iZw59nNAP6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSejFA8rASZXpg04TVDPHFfE6YSllCOG2bJgt48RdvVrQy5hvQ/viewform"
+    },
+    {
+      "section": 49,
+      "title": "حق الجار",
+      "short": "https://forms.gle/U8YGiVqBrTLppx268",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScdabTaSKeYXu9DZ1O-czArEJKR3-JC6zFSzi0e8oa8yqfEpQ/viewform"
+    },
+    {
+      "section": 50,
+      "title": "القراءة وطريق الخير",
+      "short": "https://forms.gle/9EfB5NaaAv2sJddQ9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdmrRnaKyCqPO29-JGMVwDebh9IrZiPMRvw3m0jEDHln-baTg/viewform",
+      "questions": 13
+    },
+    {
+      "section": 51,
+      "title": "الكريم واللئيم ولذة العبادة",
+      "short": "https://forms.gle/heRWq16XDfEjkATVA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCOHSDb3gFo1dGhCquBSJgJgC_4KDB5C5QYIFMhnkCqXMhgg/viewform"
+    },
+    {
+      "section": 52,
+      "title": "مالك والقناعة",
+      "short": "https://forms.gle/VZ4RpS4GEVPXZqpR8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfh60XxoBOLuvR4uDB6sONEa-pt6FEkWVQv1J0p8ssYJ91fjw/viewform"
+    },
+    {
+      "section": 53,
+      "title": "الإمام مالك والحياة الفطرية",
+      "short": "https://forms.gle/MkJU7F4ntiGZP2yBA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdKAzCDsP5PhZvfVtnTzcNUALFJPBRj5yIEUUU7WUNntCR1Kw/viewform"
+    },
+    {
+      "section": 54,
+      "title": "الحضارة وإيطاليا واليابان",
+      "short": "https://forms.gle/62Guj2Wd7hKj25XV9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSegq2qvC3kQimErwJqHFLyf8GU2a55WulWQaGmx6ua8mUg_4g/viewform"
+    },
+    {
+      "section": 55,
+      "title": "التهاون بالمواعيد",
+      "short": "https://forms.gle/PLEUrv4JRw6woAWQA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfHcZYzVRF8F_750NvDQ0z7PFSLbEW-mK1wif6VEFeN1GrGJw/viewform"
+    },
+    {
+      "section": 56,
+      "title": "الحذر والفطنة والمكاتبة",
+      "short": "https://forms.gle/Yec5TmXCVNT1qXMF7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCZEJMEBjuM_SF7vS7VbHvu731k9G2Sqb717MPJooSywu8bA/viewform"
+    },
+    {
+      "section": 57,
+      "title": "الاستسلام واليأس والشجاع",
+      "short": "https://forms.gle/XzVmc26NggkoZNhq7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfa3z6D7U72OC0xQvYzpi8MfswqJ-1yd2CfYlGM6MFi5FifJA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 58,
+      "title": "المركبات العضوية والمقابلات التلفزيونية",
+      "short": "https://forms.gle/21S1k4TmKrssrhV26",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdJ41361F42w3tZiSCGmRztLbN_r4SsAvJiAy3ltPgAV6ss4g/viewform"
+    },
+    {
+      "section": 59,
+      "title": "التعامل مع المبغضين",
+      "short": "https://forms.gle/dwZaT6C4J2jpBDX57",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfV0_govdbz8fb0RXf66tIcE8xernBqbSzcXwenDFdA2jiv4w/viewform"
+    },
+    {
+      "section": 60,
+      "title": "البرق وفوائد الشجر",
+      "short": "https://forms.gle/GCrDgPE3P1wRHsg96",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScN1YPGEkWDkPnaQ0KPaBUYQW9-VCR482mZdMca6Pwvm4hzzw/viewform"
+    },
+    {
+      "section": 61,
+      "title": "الحرف اليدوية",
+      "short": "https://forms.gle/egYf4dJuQySXV3Xt5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXp9KYPFkHkmJQvKVIF21UISuZiT3xM3-VV6ihkPcPTjTc8g/viewform"
+    },
+    {
+      "section": 62,
+      "title": "الأديب وفصول السنة",
+      "short": "https://forms.gle/fbxyUVhgDZwyBAy28",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScXjrrgA_DTti29a0IipV6GnOHK1KGIuFgsf5hymiCJCvfgpg/viewform"
+    },
+    {
+      "section": 63,
+      "title": "الطموح",
+      "short": "https://forms.gle/UqH7hWkLCXe8B82N8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSew32tQZfLG7vx3kQwzovJrBVY-zvHZgHvVKK7j4uvnh5HdNA/viewform"
+    },
+    {
+      "section": 64,
+      "title": "يوت تاركينجتون",
+      "short": "https://forms.gle/Efh1Rr5hVbyrT37A6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSemheV9W1LhMOlyacpVfYKp9iyGKgJAuaD47uZ82hmGH8Fc4g/viewform"
+    },
+    {
+      "section": 65,
+      "title": "ماضيك الحسن",
+      "short": "https://forms.gle/HMkuwE71zLxck8gz9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScAwhIQHrVKGhrr_iNJqZXF7BCXt8UbnGI4YaxG2g768fjrTg/viewform"
+    },
+    {
+      "section": 66,
+      "title": "الوطواط والمسك",
+      "short": "https://forms.gle/TD9EJuHBPjJbcCP3A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc83WYRUX6kbBqv2hxk8wvDJ6EiLv34JLpJbYywRV_0rElAlQ/viewform"
+    },
+    {
+      "section": 67,
+      "title": "الصدق في المسميات والفراسة",
+      "short": "https://forms.gle/VCHxJ611vLg2HNwJ8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd-St7pUddkQ0phcHnMLijH5kh8gRu946NmX9MSWLWY2cMX5w/viewform"
+    },
+    {
+      "section": 68,
+      "title": "التنقيب عن النفط والأشعة السينية",
+      "short": "https://forms.gle/wjmnbwZXcsNB8uf28",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScKbMPVPp1Osr_tKhwC-TXVkKYCMZ_BUrBIxrwcc3Y7WoNI7g/viewform"
+    },
+    {
+      "section": 69,
+      "title": "الرجولة في الإسلام",
+      "short": "https://forms.gle/nHw4DQhsHdCfiPfK8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSesQFmWaRH_ImvUHoBmv2tIXBjeqDD_8AaJqGV3Zf6-i5qSAw/viewform"
+    },
+    {
+      "section": 70,
+      "title": "واقع التعليم والرحمة",
+      "short": "https://forms.gle/3KouUryBE45qVyTR6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdOvlkN1_qRDTial2q6NRGeu_zyhc0EbkAeqmYobYPjdUM_Eg/viewform",
+      "questions": 13
+    },
+    {
+      "section": 71,
+      "title": "حشرة السمك والتهاب اللوزتين",
+      "short": "https://forms.gle/sRtTCm1seGEz7Akb8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf16ybEvr0Do6lH29Blg205M9ldMLHJVdo2XJlJ8v-IXXxBig/viewform",
+      "questions": 13
+    },
+    {
+      "section": 72,
+      "title": "التوحد والتنقيب عن النفط",
+      "short": "https://forms.gle/nQX3u7N5V4D1Yyjx5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScL8iSuDKvSxxuwGk44mUEy32PdRsKcm7GgvtTnmAhD5070Jw/viewform"
+    },
+    {
+      "section": 73,
+      "title": "المنظمات والفضاء",
+      "short": "https://forms.gle/9VSnsdAcDewuPR1M9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScpdqNnSEb5BdzSk70xYYbS0Bp4p2Lkn6wFjIJJlVWMPVhgxw/viewform"
+    },
+    {
+      "section": 74,
+      "title": "التواضع وحلم الطفل",
+      "short": "https://forms.gle/K3tPQU6rKpW1Vy6n8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfgs3EFH2SEzrGNHAjRaBPTN64Jx_QOWh8T-iHhk99tErnxlw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 75,
+      "title": "الحج وطين البحر الميت",
+      "short": "https://forms.gle/X8meauCSuguUtsnRA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7m16Qx1APjz3EfZTaSezmtQ991SDx3VjXf5nxzZtNChtPSw/viewform"
+    },
+    {
+      "section": 76,
+      "title": "التوحيدي والعالم الافتراضي",
+      "short": "https://forms.gle/nkJSYdSJAuH2z3BE7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeItpHoqgaDs9gKEeE6VOWsaSJGIDUQHqq-7DbzT8RClv_UuA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 77,
+      "title": "الالتفات في الصلاة",
+      "short": "https://forms.gle/fCvXcVdPXiffeKVf6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVL2dNLji-mOh1krPy1T78f7T8nWRfnnkc7c0MW7qy5zXNmg/viewform"
+    },
+    {
+      "section": 78,
+      "title": "الراغب بالنجاح والمنظمات",
+      "short": "https://forms.gle/2sXNLtCVq3S6osYb8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdBWgFTao2rEK_l5OqgwQZi1zTM1tnZEl1OrbDopt1rQZnyOg/viewform"
+    },
+    {
+      "section": 79,
+      "title": "البيئة وحب الهيمنة",
+      "short": "https://forms.gle/YiWL6WoFiEPwbNFZ8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeF4xdqvfKmMVTu5j79bE0IB8aWTCJ_j6FfrLvUDNT_B8Gqqw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 80,
+      "title": "العقل والعاطفة",
+      "short": "https://forms.gle/rmvtK82LtRFouj8T6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdPGcxMduOAMovHWMDyEQ6xb7_UyHClW2yh4JHiv4DzA97PuA/viewform"
+    },
+    {
+      "section": 81,
+      "title": "زحل والتآلف",
+      "short": "https://forms.gle/u26EnMqDe5uNmkko9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeOFBofUTnsqfwZBSqGY37pU96A8tWFngd798g8uc_0gPS3Cg/viewform"
+    },
+    {
+      "section": 82,
+      "title": "القلق والورق",
+      "short": "https://forms.gle/MpKEFmoqP89rop9k7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfB4u1AbjoXSs4ktWpzqmdzShJxr9iW2i07iBz0c8MdiryG4A/viewform",
+      "questions": 13
+    },
+    {
+      "section": 83,
+      "title": "العطش وتحمل المتاعب",
+      "short": "https://forms.gle/4x84bZ8qhm5PL1iCA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdBH0RME-xQFymylH6yi9OsVk2Enbx2O8fO3LoYY_sxAV_n_A/viewform"
+    },
+    {
+      "section": 84,
+      "title": "الطاعة العمياء",
+      "short": "https://forms.gle/6g4o1qudzGWKSjNe9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSez_nNLwUyaoQjA6nRNJk8r3RWyyPiK201O6DxWgGzUHsDuLQ/viewform"
+    },
+    {
+      "section": 85,
+      "title": "المدرسة المونتيسيرية والموضوعية",
+      "short": "https://forms.gle/2S1k7kxZjtgapwQZ7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdsJIypBciFfEijzTuQocG15OszQ2sN4vA5wQLwO9Ebr6GpCw/viewform"
+    },
+    {
+      "section": 86,
+      "title": "العمل التطوعي",
+      "short": "https://forms.gle/xvSxC5fGwSai7NhM6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeOyk4xu3YtD-AHAvhzcg54IXF14KVB_ONutgF-njqoEKm3ig/viewform"
+    },
+    {
+      "section": 87,
+      "title": "أحلام اليقظة",
+      "short": "https://forms.gle/mqDV8h2rGWAEFykA8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf0JCmaERLCitD9az3NkMHm_QpcDqVGTcItgZDZLU-3b-1ItA/viewform"
+    },
+    {
+      "section": 88,
+      "title": "العقل البشري",
+      "short": "https://forms.gle/qdUdVH5Hqw3upMhMA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScOpXv4RR1Oih8bD-QWZvOILFhyFLovLXB5Bl_3UPFTbP7t1w/viewform"
+    },
+    {
+      "section": 89,
+      "title": "الإنسان السعيد والفراسة",
+      "short": "https://forms.gle/qryGXMjN4YqkQan67",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeXm5gfvvAHSL6DqgSYDgdoZ0uWgTPe-yNZtXJGAREvvaofIg/viewform"
+    },
+    {
+      "section": 90,
+      "title": "السعي نحو المعرفة",
+      "short": "https://forms.gle/HFYAjUTma18jhFNQ8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc951gNWlPeGkv4gs1HmzndNjFDA_FP4-UWBQciX_e3D5rsFQ/viewform"
+    },
+    {
+      "section": 91,
+      "title": "تلمسان وكسوة الكعبة",
+      "short": "https://forms.gle/qwdRc5R2UfZeDyPC9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeFy5N5Ze9Qm17rP2jncoDPMpGuU53sQFivodEffrrvdyhavw/viewform"
+    },
+    {
+      "section": 92,
+      "title": "التضاد اللغوي",
+      "short": "https://forms.gle/nw5wQrh2a73iSdkb6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdp4xVAY6uR9EbgoclRnlqEn9iq5Qqa_C9uG89zCzjYN4JX0A/viewform"
+    },
+    {
+      "section": 93,
+      "title": "البيئة والأزياء",
+      "short": "https://forms.gle/snRyCBw51nLTGzCc6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScNasVJdor8ynkAVxm--740XYHk5YhrZv-oQyzUKzCGj8Qb8w/viewform"
+    },
+    {
+      "section": 94,
+      "title": "المشاورة والاستخارة",
+      "short": "https://forms.gle/W1psuPiJECbuAWB4A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdfClXyf14j9HyJZhTVVhrMBAsMX2Aul6ntvoQpjHpuK4dnVA/viewform"
+    },
+    {
+      "section": 95,
+      "title": "تلمسان والمجرم",
+      "short": "https://forms.gle/ocNda91p8QyRJS7Q8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc-B63TviWlzvCa2OSvp5qIsGe4VdUbBQRV_uSood8jqQcrDg/viewform"
+    },
+    {
+      "section": 96,
+      "title": "القطارات",
+      "short": "https://forms.gle/oxKKsdbpAjMYL1s88",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd9Mm9x-HdjWksN96WZdqQgquuGhQF7rq9yMFULTimhTD_hVg/viewform"
+    },
+    {
+      "section": 97,
+      "title": "تنظيم الوقت والموهبة",
+      "short": "https://forms.gle/McUpNizm5UKuw5hG8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfkWsl1kydsGK_-396cjdBYtRHj67oZg8q-9cD3JhZEltP0nQ/viewform"
+    },
+    {
+      "section": 98,
+      "title": "الإنزيمات وأيام الحزن الكثيرة",
+      "short": "https://forms.gle/J2JzemeoTBBx7y24A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeD56C6-lUFm5K9CqpagFGa9vnIubtg2iE-59EKs9hQOlYZBA/viewform"
+    },
+    {
+      "section": 99,
+      "title": "فوائد الشجر والمنظمات",
+      "short": "https://forms.gle/v2jz1itnL4D1JgEx6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKNTmnxL0dcwLVbUvhU0m71xBjRs4NpuSdy407ueANWv6Qaw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 100,
+      "title": "الاضطراب والتعليم",
+      "short": "https://forms.gle/rwYtvXxwFgpUej56A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdYuP1LIHrm2GkRU2TOVyCi0-sv0yov0q_98YumrSEo-e2Oiw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 101,
+      "title": "ذوبان الجليد وكينيا",
+      "short": "https://forms.gle/sRPXrTCDb7aDnU2DA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfujzbpY3HLnvbkwZVRypbbMvl3yhNL42UKIJomG-t5emwpzg/viewform",
+      "questions": 13
+    },
+    {
+      "section": 102,
+      "title": "القهوة والفطريات",
+      "short": "https://forms.gle/2Jx8ZESxpm8X6Lo16",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSftRqNuULqV-ec1KtS9BTmYoy_uoFfFXsiBRxJjYWGIovDADQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 103,
+      "title": "الصفدي ووصف الجندي",
+      "short": "https://forms.gle/TFTC43BDo22D1ccW7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdoVkepY6fl14SYROnQVp9EShG8dIYzGiNbdn9PTuxUsEDKMw/viewform"
+    },
+    {
+      "section": 104,
+      "title": "المافيا واللغة العربية",
+      "short": "https://forms.gle/f9X86E26hYJHYHPb6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSftbj_fVfPI7pqQeIg11PzI_9zJTFWmQBCUW-lHWU4dv8LSwg/viewform"
+    },
+    {
+      "section": 105,
+      "title": "جاما والمكتشفات البحرية",
+      "short": "https://forms.gle/Sp19TSrA8jEP3iedA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScDovGPHZ_4_vp0jaZ2TPP7v96zoiJTLKKJZAeJuKEcCZOfHA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 106,
+      "title": "التفاؤل والشجاعة والتعليم عن بعد والتغافل",
+      "short": "https://forms.gle/iirqmQDtF8LrvePF8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeJ1ehPesD6YbwFvqbLoUWKXUaoJ6agBXMjGdTs-anomwJkqw/viewform"
+    },
+    {
+      "section": 107,
+      "title": "التواضع والتكبر والعقل والمعادلة الظالمة",
+      "short": "https://forms.gle/CygTkpiHptJM1tpDA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9iwp2qBO5zu8tbEAjztnAvBmWscEgMAlkjn7SikZg8ReEog/viewform"
+    },
+    {
+      "section": 108,
+      "title": "الرياح والفوليك والتمركز والتنمية",
+      "short": "https://forms.gle/SJNRcZzE6po1a2se8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSesKv5L5HOMpmsfgtY5ybxBEC1qgm2m0JbZSq-YpZe1kV6Lsw/viewform"
+    },
+    {
+      "section": 109,
+      "title": "ركل الكرة والسعرات الحرارية والمافيا والتشخيص والبحر الميت",
+      "short": "https://forms.gle/AoemkznwR1M7cicNA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd10LWOO6NWGuUy9dthHk078YBKNFn2fS6Q_6lw3SVmgKPFKg/viewform"
+    },
+    {
+      "section": 110,
+      "title": "الزيت",
+      "short": "https://forms.gle/n1SpSbDoenqtJy6r8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdSPx1nAMKhGcUdhqwqED8Zh1ts7vn8ltZCbSYZG2dsQT-iWQ/viewform"
+    },
+    {
+      "section": 111,
+      "title": "الرأي الفردي وصناعة الهاتف",
+      "short": "https://forms.gle/vqPPasMBfEFMNTKz8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdHW_HqrKoJjVv2eMWD32RVq4IBYYxMTOfVEa_spSak8eeCDQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 112,
+      "title": "الرازي والسفينة والبخاري والرضاعة",
+      "short": "https://forms.gle/pAzv9FdS7bTEMAsj7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdx5rLcZh2NwGOOPLrJlhnr_34MEA-1kIyJIcPy4ji-lzDB9Q/viewform"
+    },
+    {
+      "section": 113,
+      "title": "الزعفران والقصة القصيرة والنجاح",
+      "short": "https://forms.gle/FDZ5jiRAHEcVc1Us8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdHcIoFBKDOG5Q_TVtrx1KvmDaM8O-NarqNs1HG0F7dOarJhg/viewform"
+    },
+    {
+      "section": 114,
+      "title": "الإمام مالك والملح الصخري",
+      "short": "https://forms.gle/XfvsD5yior4Cbya7A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScZthfir9dVLADtCztiMw55ZTmJJVEVsuOOKQ3PDNF9wP7l8g/viewform",
+      "questions": 12
+    },
+    {
+      "section": 115,
+      "title": "الأشجار والماضي",
+      "short": "https://forms.gle/7vr6dneEmQvuwo4FA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9c2WJndK-63Wbk16HYLXJGGtnctWgpnJdO8eTEwuMkMOiQw/viewform",
+      "questions": 8
+    },
+    {
+      "section": 116,
+      "title": "مسك الغزال والنادي الرياضي",
+      "short": "https://forms.gle/ZjJnHpZwQLb2vqXN7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScbLM9ZukDq56uXszdMXGbsGpb3CJfoJH8IP7-lfAy6uyk5GA/viewform"
+    },
+    {
+      "section": 117,
+      "title": "ميول الأطفال والهم",
+      "short": "https://forms.gle/EyuLyaHb7HDvDmot9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScHVrYLLIrKZffc5tYK6BjpG2rmn2riTEKwjlKbzYR5NtpKKw/viewform",
+      "questions": 8
+    },
+    {
+      "section": 118,
+      "title": "المستشرق واللجوء إلى الله",
+      "short": "https://forms.gle/tkmbRcjeYun4Q5gS7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSew0jc_Ul48QqoJvIMEXderBAWpPoenNehmK-nu4uAw-HUcrQ/viewform"
+    },
+    {
+      "section": 119,
+      "title": "دروس الحياة والإنزيمات وفيتامين د والشيخوخة",
+      "short": "https://forms.gle/QdNMfQfeZNSQrptE8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScBQSruI7DqS-kGY8zUFE-oW2cvEBRpdV7ApSq5CcLEOqfIFA/viewform"
+    },
+    {
+      "section": 120,
+      "title": "المغناطيس",
+      "short": "https://forms.gle/YY3cPzSKuqw5aBEn6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_Hm9fWQCU17BtYp0A2s8peVmSW6pdR4Yet5kPHKGcUJIqIg/viewform"
+    },
+    {
+      "section": 121,
+      "title": "الترجمة والرياضة",
+      "short": "https://forms.gle/CeeizqDz1YgtVbJD9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfAIeyDkZwy04G9ZQeUTvOrdJLvsqvTCYq07NLkpXRxWrGeAg/viewform"
+    },
+    {
+      "section": 122,
+      "title": "المتلقي وتقدير الذات وأحمد ديدات ووسائل الإعلام",
+      "short": "https://forms.gle/12swV3rqfk4gT7Mz7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfOZLd5IdeJDs31uxC5gjwHTiWm9oR3Bx4T4l7P4aB5ox_cDQ/viewform"
+    },
+    {
+      "section": 123,
+      "title": "أهل النظر والمروءة والشجاعة والسخاء",
+      "short": "https://forms.gle/5tSpVARarmuvHEAH7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc9bmEO7AEhqeREQjCEmJlqQ6jBpBSrrU-QR8pjZq8zCaMpjA/viewform"
+    },
+    {
+      "section": 124,
+      "title": "القاضي العادل والليمون",
+      "short": "https://forms.gle/eEQxaoxXZZ9yCSVG8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfKrbx9Px3OZUFjkVaU71E4yVwptxLbqADX1JrIc4X7JdkDxw/viewform"
+    },
+    {
+      "section": 125,
+      "title": "الصديق المزيف والأعمى",
+      "short": "https://forms.gle/4djDNm9DWNUAoEpy9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSewr57rs8mTaS2RpwfDNWFlLAwUn3DqCDCfjw0MjHEqX4J2kA/viewform"
+    },
+    {
+      "section": 126,
+      "title": "عمر بن عبد العزيز",
+      "short": "https://forms.gle/7Ex4jbpe5LNETxcp8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDhCH3TvKIxf3GFqEBHxWrrxrMM90w_UAoQziAVEFdK42v5g/viewform"
+    },
+    {
+      "section": 127,
+      "title": "النيكوتين وتعدد المهام",
+      "short": "https://forms.gle/MXshKFGaNqk49djt9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScIZjZKW0nd4LXaggGehA9YoTV62m6MG_-HyWhO7_oPRLEWgw/viewform"
+    },
+    {
+      "section": 128,
+      "title": "أبو بكر الصديق",
+      "short": "https://forms.gle/jTVHQ2HxkWiLQGH3A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnKc6AJSgomgIgounxBK8d3680F1kqcW66C6fyuwR0EC0fCQ/viewform"
+    },
+    {
+      "section": 129,
+      "title": "البكاء والاستماع",
+      "short": "https://forms.gle/HzdWfMU4QJ55icse9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScrpH7LKtLXp1nOOHRRrW31JuTXq0U7apKPaJw4Y7WZmGKpRg/viewform"
+    },
+    {
+      "section": 130,
+      "title": "السفينة واللغة العربية",
+      "short": "https://forms.gle/zMKLGLtrL2U5NC3Z9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSegKC4EL-QUaySTsNN58TPDRR9H-p0e2Ba0lgEdYZcqiU8Pxw/viewform"
+    },
+    {
+      "section": 131,
+      "title": "مالك الحزين",
+      "short": "https://forms.gle/mpL4uJQWwsodWGyM6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdNYXLL1PHUxDSjjC_ThIWWsEnaIcs86y0PZcACqEuEJBBWcg/viewform"
+    },
+    {
+      "section": 132,
+      "title": "الدعاء",
+      "short": "https://forms.gle/odjpH7T58EDS6fZ26",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfKUxob7YUPpQ7lIRxP04DA0EqjAamVSckHy2AjG6Zb-sSCnA/viewform"
+    },
+    {
+      "section": 133,
+      "title": "الملك المعطي",
+      "short": "https://forms.gle/USsx5FwkwD4DSJP68",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSen3U1w1dnE19AnOeqo0lzwjj9pfkphyoSVorChy4tgZjNrvA/viewform"
+    },
+    {
+      "section": 134,
+      "title": "الاحتراز",
+      "short": "https://forms.gle/gm8HjN81859TDMSR9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdfNGLNsdiXSJPqpZQk0zNWqiTGBoIbxDsw6DvafMNzy7KnvQ/viewform"
+    },
+    {
+      "section": 135,
+      "title": "الحوار والجدل",
+      "short": "https://forms.gle/EBEQiNeaWxupx89A9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCv2__5g3sg3N3WSh_yMbe86AlEDC8hekAg2ae8PVZeSQ8jQ/viewform"
+    },
+    {
+      "section": 136,
+      "title": "أرامكو",
+      "short": "https://forms.gle/8XuT9JXLvpz4e8Xz7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScTAAcy3h-3gJnC-QWLXSbkARXgOiVwbiYVnc_xxZveQsnyqQ/viewform"
+    },
+    {
+      "section": 137,
+      "title": "السفينة والسكري",
+      "short": "https://forms.gle/J4n4Sc3fDWJ1qrfj6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSet6LnmChPo0u0ibVqPwREpR2aVQyCSF5JXAU0nKYHJnNrEag/viewform"
+    },
+    {
+      "section": 138,
+      "title": "التاريخ",
+      "short": "https://forms.gle/5CxKGvLbszmHUGmE9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfb326yAPzWnvQBr6oMIW8ofIRplFqEt7cYAwh_3aZCFC4Lfg/viewform"
+    },
+    {
+      "section": 139,
+      "title": "تطوير الذات",
+      "short": "https://forms.gle/UeCDTwD3r6fBsjxQ8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfH3hYA5oMNFO0_PUidc_yrtA6uT1trmU70nCngTfBUvyMi1w/viewform"
+    },
+    {
+      "section": 140,
+      "title": "جوامع الكلم",
+      "short": "https://forms.gle/EXtNW7VqgipzSt4bA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeN-oBMvCn8Aj40NMXepJy-KhsH8aRjkkAemrxAXaX4NqCHQw/viewform"
+    },
+    {
+      "section": 141,
+      "title": "علو الهمة وفيتامين د",
+      "short": "https://forms.gle/EcxivEH2ndTxs9Pt9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd_1tnlGHpEgUEtVyHAy7-1zoV7429UInmuQEBeCtH0fDU_ww/viewform"
+    },
+    {
+      "section": 142,
+      "title": "الأعمى والمعدة",
+      "short": "https://forms.gle/pLqm39XVWCkPZzoC8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSees09Rf7RPBz847gp2agy_cyAvWE6o32hp8nhqi8J06FcogQ/viewform"
+    },
+    {
+      "section": 143,
+      "title": "دروس الحياة وانحراف الأفراد",
+      "short": "https://forms.gle/UVftswhkcpjpeDcu8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScFtZM1DX8txNSdGGPu0A-KsS_xOoz5bklsWUAgCeFtfGIPIw/viewform"
+    },
+    {
+      "section": 144,
+      "title": "العمل عن بعد والاحتباس الحراري",
+      "short": "https://forms.gle/W6Uti1bfZSWVEiHA6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeeSaKEQfBXtXq8v4eLts2_PibyOBrCLGlgFbV5LFfm0EZdIg/viewform"
+    },
+    {
+      "section": 145,
+      "title": "الإنفلونزا وسوء الاستعداد",
+      "short": "https://forms.gle/1HWdsWzBqoTBHcYB9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLN-zzRHvnFXrgxZwaHt3cV7B2UfQJFQqXXVR44WQOU2pFgQ/viewform"
+    },
+    {
+      "section": 146,
+      "title": "حرب بكر والطاقة",
+      "short": "https://forms.gle/VPb7JogFnp52MmDf9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWBG4sahcbe8KgCDo9zQyUXyoIlVImNArCdkP7SCX9ZeNgTA/viewform"
+    },
+    {
+      "section": 147,
+      "title": "معركة ذات الصواري",
+      "short": "https://forms.gle/QvSBo59fhsBWNLSd8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScyynn7MHZClMCsn0OB4k9dZ4Q1qolFP-3dLWiqJUsvXnHtRA/viewform"
+    },
+    {
+      "section": 148,
+      "title": "الأمثال وصناعة الأدوية",
+      "short": "https://forms.gle/d5CiMsKGiPVPSawR9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc3TZiZkkdu6E8DYHPM1LWqGguXhfCx4oiMnC0p-wlyCXgsJA/viewform"
+    },
+    {
+      "section": 149,
+      "title": "العقل أعمى من البصر",
+      "short": "https://forms.gle/yp9RUzVNaFDFcUAz9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf5r-q1xST7lvyMbRj4P8Pt78A4sQIqrRkpTBMjcG6jJfM_tw/viewform"
+    },
+    {
+      "section": 150,
+      "title": "الأيام دول",
+      "short": "https://forms.gle/t8bSmFq1w6zXCiK8A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe-LXuvVlEH0wue5UTQjFsnbN-Hs3vHtEijOzzFrpQeP9iHZw/viewform"
+    },
+    {
+      "section": 151,
+      "title": "النفط والغاز والمعادن في المملكة",
+      "short": "https://forms.gle/q1YqAM6Z3KUaCubW6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHuu6R2WogMNJ95uFDJHBwQ2KKeQZ9VcYsyyQSq0AAfwCi8Q/viewform"
+    },
+    {
+      "section": 152,
+      "title": "الفطريات والتحفيز",
+      "short": "https://forms.gle/7fsuF1dwuYAdwgBN6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZK6q87NsHW4nYSXOttCIeNlF55syyjP9fr3rTA5GWiUIa4g/viewform"
+    },
+    {
+      "section": 153,
+      "title": "الأمن والعصامية",
+      "short": "https://forms.gle/spcyyX3Em8LuRC8G9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSckrdWXcOQfQ2Xjwa31s41jmDMRJSTevxlDZpIWhhn0G-VJ_Q/viewform"
+    },
+    {
+      "section": 154,
+      "title": "الألياف البصرية والاضطراب",
+      "short": "https://forms.gle/JRTfL8pS9XKgkJ728",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdwvhMwVAo1YeXBqx8XrcxzkRvI49ug65jQiz_huLGro_V1Fw/viewform"
+    },
+    {
+      "section": 155,
+      "title": "الاهتمام بالمظاهر",
+      "short": "https://forms.gle/VCUgF69saxPvzL8cA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScwBomMFutzAVW5WYjbpL3lxwaLYKiUAeMN3ZnbdF0dxNBVMg/viewform"
+    },
+    {
+      "section": 156,
+      "title": "الصحبة وأهمية القدوة",
+      "short": "https://forms.gle/7eoW3WnYL6heyRmq8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdwFV66pcZ6yAh2kWNux8ensgChcHMOIlE8DLBLL0It5Ot8w/viewform"
+    },
+    {
+      "section": 157,
+      "title": "الصبر والقناعة",
+      "short": "https://forms.gle/GEqvBrQMmVozhndf7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScRBOs3phXJ2E13ujTj-3qCGceRjoxyBFWPPZg0p6z7FrXhNA/viewform"
+    },
+    {
+      "section": 158,
+      "title": "الشاي والزعفران",
+      "short": "https://forms.gle/bERgsSvupUvpeEr76",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqKYVr4v1vRNDabVHpm0Lp_8Xi0xV3lkrg_uBNwXvPTfxEsA/viewform"
+    },
+    {
+      "section": 159,
+      "title": "البعوض",
+      "short": "https://forms.gle/mrSmZSFsVqPKJCQP6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSccanh6iwcFffP6ErBIcw7GYKWmM_dG5xErvru1qhd3irWD3w/viewform"
+    },
+    {
+      "section": 160,
+      "title": "نوبة الهلع",
+      "short": "https://forms.gle/vopFXP4EsE8XS6BX9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUi3sF4KGLZEEqlnpeXhp6koL8S9WcDjNJ9aIO__7MQLXjLg/viewform"
+    },
+    {
+      "section": 161,
+      "title": "الغلطة ولسان الفتى",
+      "short": "https://forms.gle/3nAFRMkfS3R3Hizz7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd6I4cVz3wFKDKaRR-0xAQd86zanPj-Av7qXEW3oNQNToH1PA/viewform"
+    },
+    {
+      "section": 162,
+      "title": "قصة الصحراء",
+      "short": "https://forms.gle/AiarX4RMz8if1yQN7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfxblxR3sKPW0ddc8QCB--LY7hYZzk8iIT2nWliklKYJHFL-g/viewform"
+    },
+    {
+      "section": 163,
+      "title": "شكر النعمة",
+      "short": "https://forms.gle/EJHRXQoAYmexme4A9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdPYeCsjCyFz9jx-f1Bm8-ZHst_iDO5-5wCp8bG8QoVejl_jQ/viewform"
+    },
+    {
+      "section": 164,
+      "title": "الاحتطاب والإنسان السعيد",
+      "short": "https://forms.gle/A1KmhNxsW6pGcFNPA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSemxRlrkgocIv4TkL4vkTtyPi1eG2h3ruiIozShpsdu5QWngQ/viewform"
+    },
+    {
+      "section": 165,
+      "title": "الإنفلونزا ونعمة البصر",
+      "short": "https://forms.gle/2A9mpzQ5augFwSKX9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSedcnCl-xXNLO85WSBHhzifBlVxH-FXurYEO305xSGvMeipfA/viewform"
+    },
+    {
+      "section": 166,
+      "title": "السحب وموزمبيق",
+      "short": "https://forms.gle/KHX2jmCPtyTVNcSN7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdindOUDwT9dp8_i5or1KXBkpIfP6j2Z3CSRRYDNBen9YfO4w/viewform"
+    },
+    {
+      "section": 167,
+      "title": "الحوادث المرورية والتصحر",
+      "short": "https://forms.gle/3bTkakYiwrEqAzUbA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfl9NZVEN0997Sefb_6OwixJ1cXGaRYeMBv1q7V74USZbIg_Q/viewform"
+    },
+    {
+      "section": 168,
+      "title": "تقليم أشجار الشوارع",
+      "short": "https://forms.gle/4AQyhFJKggPML3n97",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfvRwmXJH7FjP1qn-ekNcXfIFZGN7mjyq-lXyyYkmACPEU4pQ/viewform"
+    },
+    {
+      "section": 169,
+      "title": "القمر الصناعي والبوتوكس",
+      "short": "https://forms.gle/2GoEgM3kQ6io6mcD7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxFEBvjOeZD5sxOzgejJpMo5dBegBr_OqDHB4YIv-Goxbxxg/viewform"
+    },
+    {
+      "section": 170,
+      "title": "غاز الهيليوم وصناعة الورق",
+      "short": "https://forms.gle/Ar4bnu2iCQHKnbePA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScsCIlbsvYAtyz9TKq7zf59bmsrcSOmdhcYe2twReyQpaWCdg/viewform"
+    },
+    {
+      "section": 171,
+      "title": "السل الرئوي",
+      "short": "https://forms.gle/gvJoT3oZ44gQQTQaA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBzMMmn809SGmlV_nlkG13Mr9e6sGWrvelaqN6qjxbFUKrgg/viewform"
+    },
+    {
+      "section": 172,
+      "title": "حلي النساء",
+      "short": "https://forms.gle/HBLwbBdGfiJbMtKp6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScLp4POpJ7q2nZblf97fhz4ijZwYyCMfe62HtBCSaESomZ8pA/viewform"
+    },
+    {
+      "section": 173,
+      "title": "المكنسة الكهربائية",
+      "short": "https://forms.gle/kkvU8dvXawCvfbWN7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdpebLFxt_9l15kIjQTTjOi60muWqjYWnYVgAYbihVeUdIJtQ/viewform"
+    },
+    {
+      "section": 174,
+      "title": "الملول",
+      "short": "https://forms.gle/zVFXxVSH8F3Zxrsd9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeng2pgb_AfmPa4M32hvo8SeG9G34ardNcLiGAibYkVY4yhUA/viewform"
+    },
+    {
+      "section": 175,
+      "title": "الضغوطات النفسية والتصحر",
+      "short": "https://forms.gle/s2KXkD9qUbv32AU87",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeij2McqHxxLVrMXAFuODjvfDvkTlP_YRfqaT5ln3T6xDSo6A/viewform"
+    },
+    {
+      "section": 176,
+      "title": "جاليليو والمتعجل",
+      "short": "https://forms.gle/MGZL7ZdToahQiFas5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfNYGqEDqwpi_56yfGJzH-ZDzx13TQDkwjYDM0qxZQyL6Mwew/viewform"
+    },
+    {
+      "section": 177,
+      "title": "وصايا المتحدث",
+      "short": "https://forms.gle/yrSgKtKwqdWHBSRJ6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtz5IrTKKzvKPvza4yBtEzL95aotRXy06O1IwyPaAL8cSXBA/viewform"
+    },
+    {
+      "section": 178,
+      "title": "سعة رحمة الله",
+      "short": "https://forms.gle/8Zz1p1A34R4eRtVV8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdyx4n0T_Xjr43nGrK1iMhxgqjNKW93Wu5Qk6YRurezX-tDtw/viewform"
+    },
+    {
+      "section": 179,
+      "title": "صناعة الأحذية ومجامع اللغة العربية",
+      "short": "https://forms.gle/kQj9mnn233Z6386B8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeaYm_jnHE7GW_VSLl2m7bhZZUGoIiEobAPh7IqR7vfrQNppw/viewform"
+    },
+    {
+      "section": 180,
+      "title": "الإسكندرية والزراعة الواسعة",
+      "short": "https://forms.gle/QPLNThiPsWDMrVNw5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdI4_uvNp6mURdEYd0xm972IDz5SOpBwYySFATw7gsidCx-ag/viewform"
+    },
+    {
+      "section": 181,
+      "title": "المنعزلين والإصلاح",
+      "short": "https://forms.gle/nnjJGPzihpA1LtKp7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfoaXeLiVMtu3rueSBgiIVEhe446aUOu5XHkunxl3zKD5ZrIg/viewform"
+    },
+    {
+      "section": 182,
+      "title": "سرعة البديهة",
+      "short": "https://forms.gle/eeyHW8zYxqjdHMJm6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfx3_LkifyTnGCvEMxABFUoebcpqbfq-AWz--d_KJAQUW7MYA/viewform"
+    },
+    {
+      "section": 183,
+      "title": "إعادة المجتمع",
+      "short": "https://forms.gle/iZTKdW4r7Mu5YgXf6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSePrpDTNu8KkJT1HAlIPPmCIrtrDcuET9MuM1-FZYaPHi4Jbw/viewform"
+    },
+    {
+      "section": 184,
+      "title": "تلوث المياه",
+      "short": "https://forms.gle/mEmhtntaWZUz5aKv9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScRdLkWcJa6V6-JV9IRKQwQPiKjKH6E26utY0gKIMI6RFLYXg/viewform"
+    },
+    {
+      "section": 185,
+      "title": "أخطاء الآباء",
+      "short": "https://forms.gle/SJoSCJ2oMHV2aRBW7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdihjqbbIUZwWsLqZXoDKFBTB_WwKbqtsX_bpyidAqx6cZe_w/viewform"
+    },
+    {
+      "section": 186,
+      "title": "نتائج الإهمال",
+      "short": "https://forms.gle/VLhvggqhnH1MWLdH7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCXT_Cm7RlcnBLHGsjFHKfJ07qyVja0FYxspl8Kk34_A6nMQ/viewform"
+    },
+    {
+      "section": 187,
+      "title": "المبيدات وجمع القرآن الكريم",
+      "short": "https://forms.gle/UoecBj3VcM9ArCdN8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5JppmIPmknZOq_Qmp4bwylJd_cTVYkHOS4PQk_5VAVSkCsA/viewform"
+    },
+    {
+      "section": 188,
+      "title": "المتفيطنون والبخلاء",
+      "short": "https://forms.gle/6Udh3ri2heE6whhm8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScCe_NNsk05DD6vT-qf4Rahd0tPx0jktAITxKPrLoN9abpDjQ/viewform"
+    },
+    {
+      "section": 189,
+      "title": "التغافل والتمني",
+      "short": "https://forms.gle/yrDKSr7R8WrUCkjd7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeGaD4pRdz-WAhSj-9qFNHsqHJ9oOgOmCg-ETv7egnPomhbXw/viewform"
+    },
+    {
+      "section": 190,
+      "title": "علو الهمة والغواص",
+      "short": "https://forms.gle/jU2NUrY7hSJGx9iU6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEPH4eEQvtOXTz8IwB5L3qZ-jXQgpxcBG4NhHdzn2w6LQj3Q/viewform"
+    },
+    {
+      "section": 191,
+      "title": "مصاحبة الأخيار",
+      "short": "https://forms.gle/v9QyS2ae9pgnVehx8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc1nWF2waKzdu9pDMdDX98d6dcJVcXIAOGjS1q4IpThCfqo_w/viewform"
+    },
+    {
+      "section": 192,
+      "title": "رؤية المملكة",
+      "short": "https://forms.gle/rpWzubhHgUAb6b1j8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScbvm55JBFVmbcxWcL50RM7vLD4Tw25Tt_trYNfu0P-gsJFrg/viewform"
+    },
+    {
+      "section": 193,
+      "title": "التواضع وصغر النفس",
+      "short": "https://forms.gle/bfXcrLMCiUwRVRQj8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeK3D9uq6QhRdSnprFCAN_7eqGZfc7mhSy37EoPSkVk6f7o4A/viewform"
+    },
+    {
+      "section": 194,
+      "title": "إرضاء الناس",
+      "short": "https://forms.gle/ubsiLBtmvEBgp5C89",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeN8enUmixy7HkXQiUaUDMd8USqCYRopjmgS5IH8j6adLZe_g/viewform"
+    },
+    {
+      "section": 195,
+      "title": "خلق الحلم والتصحيح",
+      "short": "https://forms.gle/fQq22f48nL39Uyp58",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfwQg_eYmdz8jGdjwaqT_eT5xUIAd6gY2c7HkNJB4M42Q43IA/viewform"
+    },
+    {
+      "section": 196,
+      "title": "وراثة العلم",
+      "short": "https://forms.gle/xCary239EcXTB7Lf6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfp7Qi6KdLrT-6-clPHzhzRw1Fo4M-qqjd1sBR48k0_L3CTDA/viewform"
+    },
+    {
+      "section": 197,
+      "title": "فشل الشباب",
+      "short": "https://forms.gle/HW9DEz64c3M341nt9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdA-0uFmRHzdF1fhxJwjJ9wjEWeDAIgbL3HJ3UGPwdRWJYUBw/viewform"
+    },
+    {
+      "section": 198,
+      "title": "تدوير النفايات",
+      "short": "https://forms.gle/4ARPJ3UMcJy6EvsG8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdw3pFS52pkACUZ7sAJEGIwPU7oIyKOgXV1Cd2i0Kr0qTk9Dw/viewform"
+    },
+    {
+      "section": 199,
+      "title": "التغابي وراحة البال",
+      "short": "https://forms.gle/gDRfYWa816KmcD2AA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdmmKP9Lu_ZQjANRi46t8hl_g05_k0lw_7EczKXYSxoxNx_6g/viewform"
+    },
+    {
+      "section": 200,
+      "title": "الإنسان الفوضوي",
+      "short": "https://forms.gle/1um3ZeNgkAmjJAaz5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe6oASwnPBlflGQBD6DEgaXhWcXsF-cXpQY8LSk94kYpzltWg/viewform"
+    },
+    {
+      "section": 201,
+      "title": "أنواع الهمم",
+      "short": "https://forms.gle/yAA1z6HwCKTBZ7Ma7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFlUi1uDLQMSxxjZn5gCR852BEpbh-A8FM_hvaeMHgOboPfA/viewform"
+    },
+    {
+      "section": 202,
+      "title": "منهج العلم",
+      "short": "https://forms.gle/aDBQAoyMtCdWc98L6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdB0MhuFxHfTIk2zjKNlRIryILRN8pmAopoekYFE9S2GUGl6Q/viewform"
+    },
+    {
+      "section": 203,
+      "title": "الإسفنجة",
+      "short": "https://forms.gle/AATJGRvXKyTnKA4c9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtIKo7EDh2xyvOkscmLvfnQM1NbZc9VkpI8OrH76-p8FSaWg/viewform"
+    },
+    {
+      "section": 204,
+      "title": "مقولة علي بن أبي طالب",
+      "short": "https://forms.gle/cQBfTCirhkJqm1WS7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd14SssrD-4ppB3YauGnEL0FFx20PVLJAVZ0vXHBxC6HJlsDQ/viewform"
+    },
+    {
+      "section": 205,
+      "title": "فن الإلقاء",
+      "short": "https://forms.gle/mDrL9JP9LZnjSk298",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfuY9221E_L7hJY-pTUgueOlAsCMRVyRPV-mu3Q7hzvL0qIbw/viewform"
+    },
+    {
+      "section": 206,
+      "title": "تصحيح مفهوم",
+      "short": "https://forms.gle/s9ggr3CEc66ZVvZ18",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfr406m464dWgJnOph-q6UsVATFtSjQyJy-eI1ErJ3lFR--9A/viewform"
+    },
+    {
+      "section": 207,
+      "title": "هذيل الكلابي",
+      "short": "https://forms.gle/NS95meSZseg9sBnn7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf-laNC2uIBzdZJeaEm_bvh5vYm7XR05ZO-seD5S1n0mgxp7w/viewform"
+    },
+    {
+      "section": 208,
+      "title": "المسيء",
+      "short": "https://forms.gle/ngheuGuqx71a7BJT9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfe90eYsx9y9u3TzbnaHbnPaj7kfl62pwxPQr67wGplOgb7mA/viewform"
+    },
+    {
+      "section": 209,
+      "title": "تعليم النفس",
+      "short": "https://forms.gle/MKLX67tdaN3ekGby6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSduFwjpRlTxVJhXsQ82Ep-fD-YcX-_cwcZNgPYLG27gdbnxvA/viewform"
+    },
+    {
+      "section": 210,
+      "title": "كظم الغيظ",
+      "short": "https://forms.gle/zryZz63hNKQVdDhk8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZw8oFoXytSnEPHJMAEwLjwAKPLcBuUqE5BKd1pgDN_rlVUg/viewform"
+    },
+    {
+      "section": 211,
+      "title": "الزهد في الدنيا",
+      "short": "https://forms.gle/Fezgm99kTXD4a6Kb6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzeufsay21Py-WqB0TA8RHcS-izMfZJshJJxe872fDrp8Bqg/viewform"
+    },
+    {
+      "section": 212,
+      "title": "ضربة الشمس",
+      "short": "https://forms.gle/rX61VzTDSST4iZWb9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf4y8W5reXPYBCqHoLaL-tomG4wz4T9FE_vCZbwv4c60LiUrg/viewform"
+    },
+    {
+      "section": 213,
+      "title": "فهم النفس البشرية",
+      "short": "https://forms.gle/Cwf4UjuYY4RqUidTA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCSzbPquSA7Uk8VrqUNVhus_D--IVWI4q7Tf1yxOiW09iWsg/viewform"
+    },
+    {
+      "section": 214,
+      "title": "أنظمة المملكة",
+      "short": "https://forms.gle/7VEXqEd7iimo9GFw9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf38sAmkNNyj-v8mKPbzVsVwVLq93BeFEk1Eq_wiDGNkq56wg/viewform"
+    },
+    {
+      "section": 215,
+      "title": "الثقة بالنفس واللغة العربية",
+      "short": "https://forms.gle/WBj3XJYezyBc6ZNX6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7iXex69dUphRe02GDNqwhDWvuUrRqCLARf-7OGooXlZ07g/viewform"
+    },
+    {
+      "section": 216,
+      "title": "صفحات التواصل الاجتماعي",
+      "short": "https://forms.gle/wGZwHnPLujBeQzqw7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnqgVV1H4IFgFPVnDxicJDXC_scB5LLA6fmW2fsNJ3b7KaIA/viewform"
+    },
+    {
+      "section": 217,
+      "title": "نصائح المهاب",
+      "short": "https://forms.gle/eV11scCu56KEod5bA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdTbD3FFX0lS2oH-SCQlTiatoK71Ew6cIQ0FGjsHLFnBD2jxA/viewform"
+    },
+    {
+      "section": 218,
+      "title": "الجمال الطبيعي",
+      "short": "https://forms.gle/K6xDQXzi77Q1Pdz96",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScyITrboxQCh3XfP1w0aCSvFG3ZUYS0I_4YvuIJMhF8KUo08g/viewform"
+    },
+    {
+      "section": 219,
+      "title": "السكري",
+      "short": "https://forms.gle/PDWFHQ7PWHF57BVk9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSea-X7DcLFGYa-WPj-SssDqYVNs_FezXXJMlnnvLInmniw8kQ/viewform"
+    },
+    {
+      "section": 220,
+      "title": "الشهامة عند العرب",
+      "short": "https://forms.gle/py6NwrzGEvb5kAxL7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBgGaumRllIlQ5RRo-0Umj2qMYoN0_RPQGGdAUZ7GRD5-m5w/viewform"
+    },
+    {
+      "section": 221,
+      "title": "الحرارة والضغط",
+      "short": "https://forms.gle/72dBZWb5CejKnvHF9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfL_JdI34e7u0VcvYsFUbTk5kAKK9KV9-iYj9Ba6uXivRSjug/viewform"
+    },
+    {
+      "section": 222,
+      "title": "تبني الآراء",
+      "short": "https://forms.gle/8V3udd8NdSiJgJpy7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdqa76kso3BHM6eF7rgGrDVI2bxoy8NmyNgxClyK0hYNJvdjA/viewform"
+    },
+    {
+      "section": 223,
+      "title": "مقاربة الفتن",
+      "short": "https://forms.gle/m4rHE5YheWAsiA4t6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSehj-4HElzotREHRS_CjzvjXpNRE-iUZKBJucwkb9f_bsK-gQ/viewform"
+    },
+    {
+      "section": 224,
+      "title": "حسن الظن",
+      "short": "https://forms.gle/LWoRMLxyNWWfHVQA7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBLQ514DaCttV04lRYAmn4qCf-5I7cdrjW8DyQmtEE2Bn8rw/viewform"
+    },
+    {
+      "section": 225,
+      "title": "فقر العواطف",
+      "short": "https://forms.gle/4DaqmCU6E5UpsjEfA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfG_tLOAlmvDrrekfuzBddEJl91T4PZnGpzkoky4GzT6Xni4g/viewform"
+    },
+    {
+      "section": 226,
+      "title": "المدح والذم وأبنية المبالغة",
+      "short": "https://forms.gle/mcGmUnUNErxGnUA17",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdRgFMfcRBa4OMuxDclEoiUgW4w-vzh4KHIgqy-8EbxOeo-Pw/viewform"
+    },
+    {
+      "section": 227,
+      "title": "الملك المعطي (2)",
+      "short": "https://forms.gle/sG7px2iJkJPxHJNc7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBHPd0WAiosA3MWNtMK_XLmS7AVpVYObC2GQSTuoq_wQcxJA/viewform"
+    },
+    {
+      "section": 228,
+      "title": "احتياجات الإنسان",
+      "short": "https://forms.gle/AcL1U3QdSneSeTDc7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUqgdc4AuiWVl_y_Kd1hXsbSbCZ3FtTyIOXxpBucNHxr6Rzw/viewform"
+    },
+    {
+      "section": 229,
+      "title": "الإمعة",
+      "short": "https://forms.gle/7jpjQKrVCnbktNad6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSemOs525g-excnew3PsiP_idSCD-iJyTU71Nq5IvmL9_ZPeWw/viewform"
+    },
+    {
+      "section": 230,
+      "title": "الاستعداد بالقوة",
+      "short": "https://forms.gle/AURv2CjBuPKitjrXA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZzl_TrF7cAvoIlhyaHB54Wr4wGb-IJ33YG0AmnQLOocKrrA/viewform"
+    },
+    {
+      "section": 231,
+      "title": "غش التجار",
+      "short": "https://forms.gle/2nG4mFUKLHyaVJyU9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf0MnRhnBj_YlNAFW2hlK_FEN7DltbJeVZXA7N5710jcp2Q6Q/viewform"
+    },
+    {
+      "section": 232,
+      "title": "الأخلاق سمو وطمأنينة",
+      "short": "https://forms.gle/MU2ej2igWYWJrYSy5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScfDxMwoopJ3jurL73jOr1xu3ss4Q7E7aJDUcbhRdeaa9zxsg/viewform"
+    },
+    {
+      "section": 233,
+      "title": "العقل والمنطق",
+      "short": "https://forms.gle/ZuUrcykjrvCFRDkZ8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3_u9Hpu8-_MbRcTeg6KhEPvOOaePjndHWSnGei1Me5G6yIg/viewform"
+    },
+    {
+      "section": 234,
+      "title": "حجم المشكلة",
+      "short": "https://forms.gle/cGA4DWbJuptDtLWk6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScjJYsvegHjR_y4UZwifPrToH_FIBnkJ_QAQ02S4Qjdk940Sw/viewform"
+    },
+    {
+      "section": 235,
+      "title": "الحث على التغيير",
+      "short": "https://forms.gle/kaZzvWiix9NAPXz27",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdG7qVDLfOo2LS1pFFBBM34nFlmF3FMzOJTi2KxnZPpQvtLXw/viewform"
+    },
+    {
+      "section": 236,
+      "title": "المودة والعداوة",
+      "short": "https://forms.gle/PJ6oBSCqqVPukY348",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe-wdvXiP3jCzNIntKtqZjdsIEqUPFm_yrE_SARo8yIdskwVQ/viewform"
+    },
+    {
+      "section": 237,
+      "title": "إثراء الحوار",
+      "short": "https://forms.gle/7jxhzeiQ4xcrWRJ36",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeW8o8TLgA8Eo1eFWy4MPovR0B0Vqgbzn7usSGhxOd4wipKiA/viewform"
+    },
+    {
+      "section": 238,
+      "title": "العالم المنهتك والجاهل المتنسك",
+      "short": "https://forms.gle/6fvC6pfw22ZiQVcR8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc-XtFL01tgIRZZUEVzeTJEXzIrNtYtVTIbO2-CzpEm-exoTQ/viewform"
+    },
+    {
+      "section": 239,
+      "title": "النابغة الذبياني",
+      "short": "https://forms.gle/YbsT3eUcy94tnPFT7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdSNDTJ6wKhRcB3y5EeQqjVVI8tZj9E8CdeN2zdAHJYc2uBUg/viewform"
+    },
+    {
+      "section": 240,
+      "title": "أخطاء مجتمعية",
+      "short": "https://forms.gle/CPZLcgjcXxRgDV1d7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdC830rzEnjpVdN5ZfkJKJQPIn9XH_RQV6USAKyph-Lb6g1VA/viewform"
+    },
+    {
+      "section": 241,
+      "title": "النباتات المستشعرة",
+      "short": "https://forms.gle/kgqPGQyTFPAfztX86",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe0VeB12LkKtRLOroMSnwXptvySQMS_dXI1ZVgigyLDtACx7Q/viewform"
+    },
+    {
+      "section": 242,
+      "title": "سنن العرب",
+      "short": "https://forms.gle/nNzSCGeKuFtkTDAv6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScJMn7y9jVZlV7huYiJ1XJLCYk06wMhaxaNmiv-PWhC3aC1YA/viewform"
+    },
+    {
+      "section": 243,
+      "title": "خلق المؤمن والحقد",
+      "short": "https://forms.gle/krPmaCrbavForKbm6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd_ElrkUbhM_aw0_zMAKWCRt1l9U0b-AfMLsxg6pU7S4HiTgw/viewform"
+    },
+    {
+      "section": 244,
+      "title": "الروبوتات",
+      "short": "https://forms.gle/C7HNSFeJSuCkRUN26",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdjOrVc65OFb21TYu479mOgHwQQ3u5TnoIPbCgSY2xQj3SqxA/viewform"
+    },
+    {
+      "section": 245,
+      "title": "احتساب الأجر",
+      "short": "https://forms.gle/sxyP4wJaa16iKUfc8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMcer-pT-Go0RJ3JQJ7OWTnJl8gTZAGfUh9-j1yzBeYl_PgQ/viewform"
+    },
+    {
+      "section": 246,
+      "title": "الحياة لا تقوم على المحبة",
+      "short": "https://forms.gle/uHr85GKDYDfmgni17",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdPqQF494wS7YaRsV5pE3m2RHv4IkRZfHYyF5MfKqVB11GZvg/viewform"
+    },
+    {
+      "section": 247,
+      "title": "الإنسان المدني",
+      "short": "https://forms.gle/xuzSKdpgGATqZV5L7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSceo3BsijTjNwZnfi9HM88ZLKrg4vU-BDfRxt-f-wHuGrzkhA/viewform"
+    },
+    {
+      "section": 248,
+      "title": "جهاز الإنذار",
+      "short": "https://forms.gle/YVfCHoaa4hyjGmsX6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXdX6h5nXsu7MQUd72RIRwJrDkAY3xVuyRGpkFValjZ2_Aeg/viewform"
+    },
+    {
+      "section": 249,
+      "title": "الرفق",
+      "short": "https://forms.gle/KstEoEmtZtxnYcLQ6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSefizEaJhiSANUXarM7_QbGAnkAgL--fEQTYs_7ginVwImMaQ/viewform"
+    },
+    {
+      "section": 250,
+      "title": "قليل الإرادة",
+      "short": "https://forms.gle/j8HXTJQWXq8aWWaG8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_I071S9baz_pWgpnPFEKJH1yRuM9E7sy2tVOhv7m5wPMi5Q/viewform"
+    },
+    {
+      "section": 251,
+      "title": "قنديل البحر",
+      "short": "https://forms.gle/5FaGFLRZwofCSqu79",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf_GTB_zIww15qmn5qoFa1ISQDxzsiIz3zmmtKWFwSSPny9Vg/viewform"
+    },
+    {
+      "section": 252,
+      "title": "إدارة الوقت",
+      "short": "https://forms.gle/gUC6hoZdhQ6NaFew5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfNwDlBLmggnr8gYIaYpIdv1HnMnW_xJOv9gHlLW8Gw8k4-Yg/viewform"
+    },
+    {
+      "section": 253,
+      "title": "الألم والوحدة",
+      "short": "https://forms.gle/hJcNiuxHcWXsST8r7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQNWrcQXcRypVIiWOGQpXUbD_sIOxTbHIAK-80RwMvprsStA/viewform"
+    },
+    {
+      "section": 254,
+      "title": "آداب الحوار والاعتذار",
+      "short": "https://forms.gle/ACNCDrikMY8GY4qz5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScnRib0_Ln-93rdwcq1UpUVIvMTUGRlT1aFTgx1SkJNDDzV4A/viewform"
+    },
+    {
+      "section": 255,
+      "title": "الشوكولاتة والرياح",
+      "short": "https://forms.gle/yeCtKYf2o6sHBJ5W9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfcnCBxv7m79ekmkHUXspRKhHtZUCgXAEgQuYGiQVIfKYJvMg/viewform"
+    },
+    {
+      "section": 256,
+      "title": "الشغر",
+      "short": "https://forms.gle/taRU8yty6LJp9ufw7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd7Syt9Qzq-PnnjcXMYh52lHqlrM9qdMOp1Au2aFWwqHXwdKQ/viewform"
+    },
+    {
+      "section": 257,
+      "title": "العوائق والعقبات",
+      "short": "https://forms.gle/q5Sp2PSMV9NbaL7A7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf4IZys5x5vWOJ6jaGhtz-oQSBLUWzcDR3_Dak7kM-df4eTiA/viewform"
+    },
+    {
+      "section": 258,
+      "title": "كثرة اليائسين",
+      "short": "https://forms.gle/n2LHgyN9HrjGxE7DA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdYGKerAh2TmAz_DZ4KkpZvrT1-QOpqomqv5k7pweX0CAwXKQ/viewform"
+    },
+    {
+      "section": 259,
+      "title": "السخان الشمسي",
+      "short": "https://forms.gle/mke2ktkURwaZEEJ4A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfPWFfoHOo0TTxSydKDwlqqPAJIonQwSQk55-jGbNK3mGgaEQ/viewform"
+    },
+    {
+      "section": 260,
+      "title": "قيس وابنه",
+      "short": "https://forms.gle/5xBy7qsfekWSBP7t7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe78kgu7lIdeYrODihEKpFLMyxB9cgL8bsYPqx_R8OnkHfk4Q/viewform"
+    },
+    {
+      "section": 261,
+      "title": "القراءة",
+      "short": "https://forms.gle/vSGk71VeGqPbZnLT6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd23GhkFKaqdlwHl5eG5khv7iiPJPOfne-jo_ekwZI61V5rQg/viewform"
+    },
+    {
+      "section": 262,
+      "title": "أبو الأسود الدؤلي والتقليد",
+      "short": "https://forms.gle/D5ngqr9ApeEPUYFu5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEEhkihEKcKuaR1Y05Vnms23CMaS-_d8Jm57Uh5YlW_Ji0Fw/viewform"
+    },
+    {
+      "section": 263,
+      "title": "الصقور والخسائر الاقتصادية",
+      "short": "https://forms.gle/WHXkHbKMaLhrYd5m8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScZ41UWspKKG0THUH-FaLFnvkgFK1cu5AwtZqpMSt5K-x4Pvg/viewform",
+      "questions": 14
+    },
+    {
+      "section": 264,
+      "title": "حضارة أمريكا واليابان",
+      "short": "https://forms.gle/T5xgvPjMJ14a9gnw8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScNTejtbAY-Z8kFdjrp3rxxeSHrmr3ZPbGCreMriiLH0uRJ-g/viewform",
+      "questions": 9
+    },
+    {
+      "section": 265,
+      "title": "جامعة الملك سعود",
+      "short": "https://forms.gle/DLwxRpi23EMYXAeB9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLmhRQoSFv-lsjzT3EmSqPZP2y06R2VIBNmW5PqapcLWVrng/viewform",
+      "questions": 13
+    },
+    {
+      "section": 266,
+      "title": "الثقة بالله",
+      "short": "https://forms.gle/UPRVZikKf3hyuG3i6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4GiX30jzSwlz6F-LB5TFHiEqt960zXaO7tq43EPN085feTg/viewform",
+      "questions": 14
+    },
+    {
+      "section": 267,
+      "title": "الهدية",
+      "short": "https://forms.gle/xPYYPheM7DwsgzAW9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScrH04P0ohw_I8MKtopvZg_keASlQVGs47U2CTPb_eXj-DILA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 268,
+      "title": "نظام الويندوز",
+      "short": "https://forms.gle/hvKu3UHmdLx7pUS36",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfuIpjEB2oHmG1nMADus0astjibVmu6H7gn0Trz8Wgvtu_egA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 269,
+      "title": "السيوف",
+      "short": "https://forms.gle/rtAUsMqMmYTHCr6q9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeo-fuUqjHBYsU9lWopbZDSCZ6U3jnIXhbi2taCT7eieCynWQ/viewform",
+      "questions": 16
+    },
+    {
+      "section": 270,
+      "title": "المرداوي",
+      "short": "https://forms.gle/tXn1snoNNir6Kg487",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdyaZX97cfeetZbEIUe3F2TRl1SfQCrClrmTBXxsnDuA0nMw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 271,
+      "title": "عبدالله بن عباس",
+      "short": "https://forms.gle/1J7RkRSoisohdGFF7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDTN_goQJsoA9Qn3cqnBLiKEWiytzFB161gG9E4BTzsLccpw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 272,
+      "title": "شجرة الزيتون",
+      "short": "https://forms.gle/3xGmqSZTr8DUyaeR8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfPVGtZcz4ZXGhVIS8xf6vBC2EaGhq6TENBPQR-VnNBXXgecQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 273,
+      "title": "أينشتاين",
+      "short": "https://forms.gle/HafX3beT5Zrw8cWGA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSciIB1PO12n1qL3ilHJxbMLrCl510oRtCHwINjgn0BTEvaj1A/viewform",
+      "questions": 14
+    },
+    {
+      "section": 274,
+      "title": "التخطيط",
+      "short": "https://forms.gle/dDMRjrA7bBAZWdUi8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeFAqdZ7RGSeOpCfllh-7Db1rn2M3Mv7y1jlSKOCjUlTH5xMA/viewform"
+    },
+    {
+      "section": 275,
+      "title": "سيء الظن",
+      "short": "https://forms.gle/3b2X15hPKGNwbZcC9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe_-lerCg_w9RZFfETWfPrk4ci-r29sULm319EC2jEmqMtd8Q/viewform",
+      "questions": 13
+    },
+    {
+      "section": 276,
+      "title": "تشستر كارلسون",
+      "short": "https://forms.gle/oiiGHvy9FBBKrvQP6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSebHCCN1usRW6PQ0t93AoxsR8fdwg7aHq9uHrLU7ZitMbTYFQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 277,
+      "title": "التعدين",
+      "short": "https://forms.gle/QaAQQ4eHgBpPJAUa6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc1-JXrI2G19pusiRybvVnBGCvmmwhVrb5KMuvwRYQDPGITtg/viewform",
+      "questions": 14
+    },
+    {
+      "section": 278,
+      "title": "اللؤلؤ وأنظمة الري",
+      "short": "https://forms.gle/L2kNU1gStvVTkhV47",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZ7fDJdbOr6BAk7HNyPQnIeHF8zKMpdF8uMY4xFo2ClJfXzw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 279,
+      "title": "عدم انتظار الجزاء",
+      "short": "https://forms.gle/7HtVEBQQY8nx54Wv6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNzKTkU6NrdKEHsjkSbEMIk6o4b5hU9s8E1nz_M3ibZtiY1w/viewform",
+      "questions": 14
+    },
+    {
+      "section": 280,
+      "title": "الاحتراق الوظيفي",
+      "short": "https://forms.gle/y6anSvMwfVKmUcjK8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfB-R17avTBZNFSDbyxszN4LMuf0QCYWATSxMG7EWydHmGnvA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 281,
+      "title": "الرياح الموسمية",
+      "short": "https://forms.gle/TBWZ1PmkJMr5vp2x6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe-NBMKfQKCow5W2kp-iTUZysVEJ8GajnR_sVsPLsmtWZ5Q9g/viewform",
+      "questions": 13
+    },
+    {
+      "section": 282,
+      "title": "التقلبات الاقتصادية",
+      "short": "https://forms.gle/MaxFhZVdrYRpGy3C6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeVNy-zxaeEdh5pDv1QEPJuIWaldhohKbYSv9OiXy1p6OX0TA/viewform",
+      "questions": 13
+    },
+    {
+      "section": 283,
+      "title": "السمنة واتِّباع الهوى",
+      "short": "https://forms.gle/c1QmiKJnPyAW9hqi7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScbrYMVHg1DNCvNLH-RWri6mSkSiQ5_HXMgj0K8W5CXjumEqg/viewform",
+      "questions": 14
+    },
+    {
+      "section": 284,
+      "title": "الألوان والوعي البيئي",
+      "short": "https://forms.gle/zd9iEBM3xipEbs8B7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeloKFtiaa78pS-p8mkwBudBD5yk_qq1KAcV-NZEzQOPc9BWQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 285,
+      "title": "القطب الجنوبي",
+      "short": "https://forms.gle/DDX26xeP1c4WYeLZ9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfPjtemF0558kCddPnj7oHjnlbinKTWtD-bsiBx0eEc6n4c6A/viewform",
+      "questions": 13
+    },
+    {
+      "section": 286,
+      "title": "دودة القز",
+      "short": "https://forms.gle/5XJP7LzLuQzz41xV7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScIpK0x0RMsemLiohwflhOPzI5k4fiX-MKKLjvy_3hXVe41mQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 287,
+      "title": "الجاحظ",
+      "short": "https://forms.gle/DUxwntrTumGPFVR7A",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScZk6eWMC2_YNZc5BK31GNZOJExTNGYa1cMTdg7IChRv3Zf_A/viewform",
+      "questions": 13
+    },
+    {
+      "section": 288,
+      "title": "الشعر عند العرب",
+      "short": "https://forms.gle/imTrskMAX23XQLXC6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0f3XaT2_-nL6dqvzxW1jEllnR6R8HTsktZRtqNeFPCQ1GvQ/viewform",
+      "questions": 14
+    },
+    {
+      "section": 289,
+      "title": "التمر",
+      "short": "https://forms.gle/aJtRwDVssxc59KN18",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1JC4SC9dOySaVU2BVIMfomHHWyrIi139DI04KhD9v20fMWw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 290,
+      "title": "الحزم",
+      "short": "https://forms.gle/5HmJKBhaayssmHfp7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSebwktweWi_lLKuiBLbz84zAY95xm8A6bFPHwgIaLpBzf498w/viewform",
+      "questions": 13
+    },
+    {
+      "section": 291,
+      "title": "الشجاعة",
+      "short": "https://forms.gle/NEgH7zf5qsnpbaYR9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScWHi6VYZlgbz2Sc3g-7D_8_DkWbSi0okd4TL67cXALkJ0kzg/viewform",
+      "questions": 14
+    },
+    {
+      "section": 292,
+      "title": "السجن والدعوة إلى الله",
+      "short": "https://forms.gle/ZTV42bf1EqC3attd7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfW0saJloE9NBRwnajuAo1RuIGNVqI5tPg5Ove3UhkhzSSxUQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 293,
+      "title": "الرواية",
+      "short": "https://forms.gle/9NZdqS1XXCUzHSXa6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf0rZVz6rHQac6Svzq9WBUoMF6h1xhGZzRsbjwrBuAmaolPOA/viewform",
+      "questions": 10
+    },
+    {
+      "section": 294,
+      "title": "ابن فارس",
+      "short": "https://forms.gle/yHZ6tojmKQHQgtN57",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSftxTSQJMi7Rt7NeoKjJLW9Txc7OubbEMeeHjqctzoF473ShQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 295,
+      "title": "الاعتقاد السليم والأمر بالمعروف",
+      "short": "https://forms.gle/xeQFcY8FqAYRhsEJ7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSewCctOyFJ46Ri4aBQBJOLFnFh2wa-RKtSmxdCncaPVlO8c6Q/viewform",
+      "questions": 13
+    },
+    {
+      "section": 296,
+      "title": "شروط الدعوة والذكاء العاطفي",
+      "short": "https://forms.gle/goW63nhDvPYakVAU8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc6kGtAqhMYRxcI60kbbiYuw-iU-hJwTG4ExhB73MaqySeYng/viewform",
+      "questions": 13
+    },
+    {
+      "section": 297,
+      "title": "النفط والسمنة",
+      "short": "https://forms.gle/a6rQC8dJAnhT3yEr8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSca36i2VEhQbjHChsGy6o__-p7pVqYWGLytmv1e4orEHV-Jgw/viewform",
+      "questions": 13
+    },
+    {
+      "section": 298,
+      "title": "تعويد النفس",
+      "short": "https://forms.gle/nBpbjQXE1NAXbRbY8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfpWpS828QrDAPcAfVKh2jsxZMVDCyjLdjOaajqfBZ73jrY9w/viewform",
+      "questions": 13
+    },
+    {
+      "section": 299,
+      "title": "الأخطار الاقتصادية",
+      "short": "https://forms.gle/aQ9Y97ssTj7QPo4z5",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeAZZoGQEBeNg-Gz754d0d0adDRXWm-m_F311b130r0tQNjNg/viewform",
+      "questions": 13
+    },
+    {
+      "section": 300,
+      "title": "البيولوجيا الاصطناعية",
+      "short": "https://forms.gle/7as2STqPxWe5MTkh8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScNcj_c4gc_sZBMg1B9k5mKWkwS2N09aKGps-G-TSpH56KjIA/viewform",
+      "questions": 12
+    },
+    {
+      "section": 301,
+      "title": "التعصب الرياضي",
+      "short": "https://forms.gle/vbfrWpTzLPL4uHY47",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdWivCxnIeyAzfKUXbJRdiulPeXBlN9ainIfS5DO21mu1SJkQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 302,
+      "title": "القمر",
+      "short": "https://forms.gle/TpuskUKS4wjEynTE9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSedW15Rf0jg-QkeinS6MUKSOMroLHyEfTfLBCz6S1lXUMudAA/viewform",
+      "questions": 12
+    },
+    {
+      "section": 303,
+      "title": "الشاي الأخضر",
+      "short": "https://forms.gle/6mNMDu4f5B7zrpVj6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfkABbNeYJzbNtHDrhQDgsS7TUE9AKXbkvjtWG_ehGQJp0mBQ/viewform",
+      "questions": 13
+    },
+    {
+      "section": 304,
+      "title": "أبو الحسن الأشعري",
+      "short": "https://forms.gle/5CUhjsfoNQa1AMZc8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfIkWjXjjlMeTFWoLgFAaSwbtYBC9ljOXYYYpU_AWr6keEjWw/viewform",
+      "questions": 3
+    },
+    {
+      "section": 305,
+      "title": "لا يلدغ المؤمن",
+      "short": "https://forms.gle/6qwPUYCto5JfiCoUA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdzqc0ZlUdD_1vXjHeeE9y8N7WZFGGYSasQa1OkYHwBg8Bdw/viewform",
+      "questions": 3
+    },
+    {
+      "section": 306,
+      "title": "إهمال الأبناء",
+      "short": "https://forms.gle/LJECLsJStFZUMDNU8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8pGrld0CqIT5S_A69xijB-mTK4BNploVBULH6Ep7jsQNHIg/viewform",
+      "questions": 8
+    },
+    {
+      "section": 307,
+      "title": "الثنائية اللغوية",
+      "short": "https://forms.gle/8ZYAF76UvTQTGaHa9",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe5FWujw4qWqFTAu8tq50Le2YVtHwR3wT7s_VT3Pz8LSUbGtw/viewform",
+      "questions": 11
+    },
+    {
+      "section": 308,
+      "title": "الناقد الداخلي",
+      "short": "https://forms.gle/6P89WmCMt28LkYVe6",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ--femqlB-C8cOm5HuonrcimsmMytp4lreo2Zsy0BKUBleQ/viewform",
+      "questions": 9
+    },
+    {
+      "section": 309,
+      "title": "الأرنب والمسك",
+      "short": "https://forms.gle/zk37pq6Q3tqowqo79",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfc8VHzNwtJVyQUUIrNApCA0LrC430MKPHMpjXyUwAd5mR6AQ/viewform",
+      "questions": 10
+    },
+    {
+      "section": 310,
+      "title": "الكالسيوم والسمنة",
+      "short": "https://forms.gle/KRB8bCG3k1gL2kxn7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfwUR7g_AkkbyK87I7a22EInxq4TdFE6FhjE_bZ_5gwe3vQTg/viewform",
+      "questions": 6
+    },
+    {
+      "section": 311,
+      "title": "الكوكب الأحمر والصديق",
+      "short": "https://forms.gle/rKd2aJ9aPXMxzaKs8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe9W1EBEuZLKFAc81ZiW_CCR8-vtNqSSSWoKk95CPoy-wgpdg/viewform",
+      "questions": 13
+    },
+    {
+      "section": 312,
+      "title": "النظام الغذائي",
+      "short": "https://forms.gle/tPBYhkqgKcJV5zUW8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScbjjFZW4c_Gde78OxNdFiiCMsmvQd0ywEDOc_WRXWAG9rEnA/viewform",
+      "questions": 10
+    },
+    {
+      "section": 313,
+      "title": "الأرنب والضب",
+      "short": "https://forms.gle/rUvu8NtWu9T54tEY8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9Lz_JlAs1_y7qd7gJ08xFYXRaFmLI9QZFRYwtzGoRhsuEfg/viewform",
+      "questions": 10
+    },
+    {
+      "section": 314,
+      "title": "النباتيون",
+      "short": "https://forms.gle/MLPgSBinVM2gUbFj7",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdU2nKydohJN7NmLu82WdKhhpKVs9MJaxbd4IFGaOH7I_Khpg/viewform",
+      "questions": 7
+    },
+    {
+      "section": 315,
+      "title": "صاعد الأندلسي والفضاء",
+      "short": "https://forms.gle/VV4hhg5CRmUjtQ1PA",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCoTULFEY7TqBnPmJ-p8fvi45ROPkBvtk3ARq94kkhVWmbeQ/viewform",
+      "questions": 5
+    },
+    {
+      "section": 316,
+      "title": "الحاسوب",
+      "short": "https://forms.gle/7oChUiyaYtX596ne8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScMyUOj45u2q2hC99BlLo8hl3_RVwzn6Dh0cADu8h_tAVbF7w/viewform",
+      "questions": 2
+    }
+  ]
+}

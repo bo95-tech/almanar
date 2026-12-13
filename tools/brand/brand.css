@@ -1,0 +1,335 @@
+/* ==========================================================================
+   Brand asset templates — المنار
+   Rendered to PNG by tools/build-brand-assets.mjs (headless Chrome), then
+   converted to the webp sizes the pages ship. Every size is in `em`, so a
+   template scales by changing the root font-size on <body>.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Plex";
+  font-weight: 400;
+  src: url("../../assets/fonts/plex-ar-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plex";
+  font-weight: 600;
+  src: url("../../assets/fonts/plex-ar-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plex";
+  font-weight: 700;
+  src: url("../../assets/fonts/plex-ar-700.woff2") format("woff2");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Plex", sans-serif;
+  color: #fcfbf7;
+  background: #013d28;
+  -webkit-font-smoothing: antialiased;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Deep pine wall, with the gold swoosh of the mark echoed behind it. */
+.pine {
+  background:
+    radial-gradient(60% 70% at 78% 30%, rgba(222, 162, 14, 0.16), transparent 70%),
+    linear-gradient(135deg, #02241a 0%, #013d28 48%, #0b5a3c 100%);
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 0.06em solid rgba(222, 162, 14, 0.28);
+}
+.ring--a {
+  width: 30em;
+  height: 30em;
+  inset-inline-start: -8em;
+  inset-block-end: -12em;
+}
+.ring--b {
+  width: 22em;
+  height: 22em;
+  inset-inline-start: -4em;
+  inset-block-end: -8em;
+  border-color: rgba(252, 251, 247, 0.12);
+}
+
+/* Cream plate that carries the transparent mark. */
+.plate {
+  position: relative;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 32%, #ffffff, #f8f5ee 62%, #efe8d7);
+  box-shadow: 0 1.2em 3em -1em rgba(0, 0, 0, 0.55);
+}
+.plate img {
+  display: block;
+  width: 78%;
+  height: auto;
+}
+
+.wordmark {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: #fcfbf7;
+}
+.tagline {
+  font-weight: 600;
+  color: #ecc65e;
+  line-height: 1.35;
+}
+.eyebrow {
+  font-weight: 600;
+  color: rgba(236, 198, 94, 0.9);
+  letter-spacing: 0.16em;
+}
+.rule {
+  height: 0.08em;
+  background: linear-gradient(90deg, #dea20e, rgba(222, 162, 14, 0));
+  border-radius: 99px;
+}
+.count {
+  font-weight: 600;
+  color: rgba(252, 251, 247, 0.82);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55em;
+}
+.chip {
+  font-weight: 600;
+  color: #f5e1a6;
+  border: 1px solid rgba(222, 162, 14, 0.5);
+  background: rgba(2, 36, 26, 0.42);
+  border-radius: 99px;
+  padding: 0.42em 1.05em;
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------------- hero, wide
+   1672 x 941 */
+body.k-hero-wide {
+  font-size: 26px;
+}
+.k-hero-wide .stage {
+  padding: 3.4em 4.2em;
+  justify-content: space-between;
+}
+.k-hero-wide .copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;
+  max-width: 34em;
+}
+.k-hero-wide .wordmark {
+  font-size: 7.4em;
+}
+.k-hero-wide .tagline {
+  font-size: 1.9em;
+}
+.k-hero-wide .eyebrow {
+  font-size: 0.95em;
+}
+.k-hero-wide .rule {
+  width: 7em;
+}
+.k-hero-wide .count {
+  font-size: 1.05em;
+}
+.k-hero-wide .chips {
+  margin-block-start: 0.4em;
+}
+.k-hero-wide .chip {
+  font-size: 0.9em;
+}
+.k-hero-wide .plate {
+  width: 15.5em;
+  height: 15.5em;
+  flex: 0 0 auto;
+}
+
+/* --------------------------------------------------------------- hero, phone
+   1170 x 1616 */
+body.k-hero-phone {
+  font-size: 26px;
+}
+.k-hero-phone .stage {
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5em;
+  padding: 3em 2.2em;
+  text-align: center;
+}
+.k-hero-phone .copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+}
+.k-hero-phone .wordmark {
+  font-size: 8.2em;
+}
+.k-hero-phone .tagline {
+  font-size: 2.1em;
+}
+.k-hero-phone .eyebrow {
+  font-size: 1em;
+}
+.k-hero-phone .rule {
+  width: 8em;
+}
+.k-hero-phone .count {
+  font-size: 1.15em;
+  max-width: 18em;
+}
+.k-hero-phone .chips {
+  justify-content: center;
+  margin-block-start: 0.5em;
+}
+.k-hero-phone .chip {
+  font-size: 1.05em;
+}
+.k-hero-phone .plate {
+  width: 19em;
+  height: 19em;
+}
+
+/* ---------------------------------------------------------------------- og
+   1200 x 630 */
+body.k-og {
+  font-size: 22px;
+}
+.k-og .stage {
+  padding: 2.4em 3em;
+  justify-content: space-between;
+}
+.k-og .copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7em;
+  max-width: 24em;
+}
+.k-og .wordmark {
+  font-size: 6.4em;
+}
+.k-og .tagline {
+  font-size: 1.7em;
+}
+.k-og .eyebrow {
+  font-size: 0.9em;
+}
+.k-og .rule {
+  width: 6em;
+}
+.k-og .count {
+  font-size: 1em;
+}
+.k-og .plate {
+  width: 12.5em;
+  height: 12.5em;
+}
+
+/* ------------------------------------------------------------------ lockup
+   540 x 712 — vertical logo card, cream like the original */
+body.k-lockup {
+  font-size: 20px;
+  background: #f8f5ee;
+  color: #013d28;
+}
+.k-lockup .stage {
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9em;
+  padding: 2em;
+  background:
+    radial-gradient(70% 45% at 50% 26%, #ffffff, rgba(255, 255, 255, 0) 70%),
+    #f8f5ee;
+  text-align: center;
+}
+.k-lockup .mark {
+  width: 15em;
+  height: auto;
+}
+.k-lockup .wordmark {
+  color: #013d28;
+  font-size: 5.6em;
+}
+.k-lockup .tagline {
+  color: #a87c08;
+  font-size: 1.5em;
+  letter-spacing: 0.02em;
+}
+.k-lockup .rule {
+  width: 5em;
+  background: linear-gradient(90deg, rgba(222, 162, 14, 0), #dea20e, rgba(222, 162, 14, 0));
+}
+
+/* ---------------------------------------------------------------- portrait
+   720 x 900 — fills the arch on the teacher pages (4:5) */
+body.k-portrait {
+  font-size: 26px;
+}
+.k-portrait .stage {
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 1.1em;
+  padding: 0 0 3.2em;
+}
+.k-portrait .plate {
+  width: 14em;
+  height: 14em;
+  margin-block-end: 0.6em;
+}
+.k-portrait .wordmark {
+  font-size: 4.6em;
+}
+.k-portrait .tagline {
+  font-size: 1.15em;
+}
+.k-portrait .glow {
+  position: absolute;
+  inset: 6% 16% auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(222, 162, 14, 0.3), transparent);
+}
+
+/* ------------------------------------------------------------------ avatar
+   360 x 360 — the round contact-card image */
+body.k-avatar {
+  font-size: 20px;
+}
+.k-avatar .stage {
+  padding: 0;
+}
+.k-avatar .plate {
+  width: 15em;
+  height: 15em;
+  box-shadow: none;
+}

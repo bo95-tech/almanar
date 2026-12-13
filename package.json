@@ -1,0 +1,21 @@
+{
+  "name": "almanar-qudurat-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "موقع نماذج تجميعات اللفظي — المنار (موقع ثابت بالكامل، بدون خادم)",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build-data.mjs && node tools/build-pages.mjs",
+    "build:data": "node tools/build-data.mjs && node tools/build-pages.mjs",
+    "build:brand": "node tools/build-brand-assets.mjs",
+    "test": "node tools/test-search.mjs && node tools/test-store.mjs && node tools/test-seo.mjs && node tools/test-ui.mjs",
+    "verify": "node tools/build-data.mjs && node tools/build-pages.mjs && node tools/test-search.mjs && node tools/test-store.mjs && node tools/test-seo.mjs && node tools/test-ui.mjs && node tools/check-links.mjs --offline",
+    "check:links": "node tools/check-links.mjs",
+    "set-url": "node tools/set-site-url.mjs",
+    "start": "node tools/serve.mjs",
+    "dev": "node tools/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

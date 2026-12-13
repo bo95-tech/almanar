@@ -1,0 +1,59 @@
+{
+  "sourceFile": "data/source/روابط الفورمات 1-301.json",
+  "sourceRecords": 316,
+  "published": 316,
+  "excluded": 0,
+  "issues": [],
+  "priority": {
+    "label": "الأكثر تكرارًا",
+    "listed": 158,
+    "flagged": 158,
+    "unknown": []
+  },
+  "batches": [
+    {
+      "id": "6dec",
+      "title": "الأقسام الجديدة بتاريخ ٦ ديسمبر",
+      "sections": 46,
+      "forms": 46
+    }
+  ],
+  "outputBytes": 72399,
+  "ranges": [
+    {
+      "from": 1,
+      "to": 50,
+      "count": 50
+    },
+    {
+      "from": 51,
+      "to": 100,
+      "count": 50
+    },
+    {
+      "from": 101,
+      "to": 150,
+      "count": 50
+    },
+    {
+      "from": 151,
+      "to": 200,
+      "count": 50
+    },
+    {
+      "from": 201,
+      "to": 250,
+      "count": 50
+    },
+    {
+      "from": 251,
+      "to": 300,
+      "count": 50
+    },
+    {
+      "from": 301,
+      "to": 316,
+      "count": 16
+    }
+  ]
+}

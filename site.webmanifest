@@ -1,0 +1,32 @@
+{
+  "name": "المنار — الأستاذ محمد داود",
+  "short_name": "المنار",
+  "description": "نماذج تجميعات اللفظي من إعداد الأستاذ محمد داود، مدرب القدرات — ابحث عن النموذج وابدأ الاختبار مباشرة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ee",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "assets/img/logo-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/img/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

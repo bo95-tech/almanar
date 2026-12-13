@@ -1,0 +1,231 @@
+/* ==========================================================================
+   Design tokens — المنار
+   Palette sampled from the logo (data/source/brand/logo-source.png):
+     pine     #013D28   the book and the cap — structure, text, the one action colour
+     gold     #BA8907 / #DEA20E   the swoosh and «في القدرات» — accent only:
+                                  numbers, completion, focus, rims
+     ivory    #F8F5EE   the paper everything is printed on
+   ========================================================================== */
+
+:root {
+  /* ---- Brand ramps ------------------------------------------------------ */
+  --pine-900: #02241a;
+  --pine-800: #033022;
+  --pine-700: #013d28;
+  --pine-600: #0a583b;
+  --pine-500: #2c7556;
+
+  --emerald-800: #012f1f;
+  --emerald-700: #013d28;
+  --emerald-600: #0a583b;
+  --emerald-500: #1a7a55;
+  --emerald-100: #e7f2ec;
+
+  --gold-700: #7d5c05;
+  --gold-600: #a87c08;
+  --gold-500: #c4930f;
+  --gold-400: #dea20e;
+  --gold-300: #ecc65e;
+  --gold-200: #f5e1a6;
+  --gold-100: #fbf3da;
+
+  --paper-50: #ffffff;
+  --paper-100: #fcfbf7;
+  --paper-200: #f8f5ee;
+  --paper-300: #f0ece1;
+  --paper-400: #e5dfd0;
+
+  /* ---- Semantic (light, default) --------------------------------------- */
+  --bg: var(--paper-200);
+  --bg-alt: var(--paper-100);
+  --surface: var(--paper-50);
+  --surface-2: var(--paper-100);
+  --surface-sunken: var(--paper-300);
+
+  --border: #e7e1d3;
+  --border-strong: #d6cfbd;
+
+  --ink: #10271e; /* near-black with the logo's green in it */
+  --ink-2: #47594f;
+  --ink-3: #5c6c64; /* >= 4.5:1 on --bg and --surface (WCAG AA body text) */
+  --ink-inverse: #ffffff;
+
+  --accent: var(--emerald-600);
+  --accent-hover: var(--emerald-700);
+  --accent-active: var(--emerald-800);
+  --accent-soft: var(--emerald-100);
+  --accent-ink: #ffffff;
+
+  --gold: var(--gold-600);
+  --gold-soft: var(--gold-100);
+  --gold-ink: #6b4f05; /* text on --gold-soft */
+
+  --focus: #7d5c05;
+  --focus-halo: rgba(125, 92, 5, 0.22);
+
+  /* Layered: a tight contact shadow plus a wide, soft ambient one. A single
+     blurred shadow reads as a smudge; two read as a card lifted off paper. */
+  --shadow-1: 0 1px 1px rgba(8, 44, 31, 0.04), 0 2px 6px -2px rgba(8, 44, 31, 0.08);
+  --shadow-2: 0 1px 2px rgba(8, 44, 31, 0.05), 0 10px 24px -12px rgba(8, 44, 31, 0.2);
+  --shadow-3: 0 2px 4px rgba(8, 44, 31, 0.05), 0 28px 56px -24px rgba(8, 44, 31, 0.36);
+  --shadow-sheet: 0 -12px 40px -12px rgba(8, 44, 31, 0.3);
+
+  --header-bg: rgba(255, 255, 255, 0.88);
+
+  /* Tinted call to action: green text on a green wash, filling on hover. */
+  --accent-tint-ink: var(--emerald-600);
+  --shadow-accent: 0 10px 20px -12px rgba(4, 69, 50, 0.6);
+
+  /* The one "strong" surface (resume tile): deep pine in both themes. */
+  --strong-bg: linear-gradient(135deg, #0b5a3c, #012f1f);
+  --strong-ink: #ffffff;
+  --strong-ink-2: rgba(255, 255, 255, 0.78);
+  --strong-icon-bg: rgba(236, 198, 94, 0.18);
+  --strong-icon: #f0cf70;
+
+  /* Rims and shadows for framed pictures. */
+  --seal-line: rgba(186, 137, 7, 0.34);
+  --seal-shadow: 0 30px 60px -30px rgba(8, 44, 31, 0.45), 0 10px 22px -14px rgba(4, 69, 50, 0.25);
+  --highlight: rgba(222, 162, 14, 0.3);
+
+  /* WhatsApp keeps its own green — students recognise it instantly — a shade
+     brighter than the brand's pine so the two never read as one button.
+     #0f7a45 keeps white text at 5.4:1. */
+  --wa: #0f7a45;
+  --wa-hover: #0b6b3d;
+  --wa-icon: #0f7a45;
+
+  /* The stage behind the teacher's cut-out portrait (both themes). */
+  --stage: radial-gradient(120% 85% at 50% 18%, #1c6a4e 0%, #0a4a35 55%, #042a1f 100%);
+  /* On the pine stage the arch needs a lighter field to stand apart. */
+  --stage-lift: radial-gradient(120% 85% at 50% 18%, #3c8a6c 0%, #1a6549 55%, #0c4a36 100%);
+
+  /* ---- The pine stage -----------------------------------------------------
+     The page heads, the contact band and the footer stand on deep pine in BOTH
+     themes, the way the logo's book does. Everything written on it uses the
+     --on-pine inks, never the theme's --ink, so it cannot flip with the theme
+     toggle. */
+  --stage-bg: radial-gradient(90% 120% at 88% -10%, rgba(47, 138, 104, 0.5), transparent 60%),
+    radial-gradient(70% 90% at 0% 110%, rgba(222, 162, 14, 0.2), transparent 62%),
+    linear-gradient(165deg, #07503a 0%, #023c28 55%, #022a1c 100%);
+  --on-pine: #ffffff;
+  --on-pine-2: rgba(255, 255, 255, 0.82); /* 10.4:1 on #063a2a */
+  --on-pine-3: rgba(255, 255, 255, 0.68); /* 7.3:1 */
+  --on-pine-line: rgba(236, 198, 94, 0.26);
+  --on-pine-line-strong: rgba(236, 198, 94, 0.5);
+  --on-pine-glass: rgba(255, 255, 255, 0.07);
+
+  /* Brushed gold: light, mid, light, deep — used for rims and hairlines only. */
+  --metal: linear-gradient(135deg, #f7e3a1 0%, #c4930f 28%, #fae9b0 52%, #b8860b 78%, #ecc65e 100%);
+  --hairline: linear-gradient(90deg, transparent, var(--gold-400) 22%, var(--gold-300) 50%, var(--gold-400) 78%, transparent);
+
+  /* An eight-point star lattice, the oldest ornament in the region's book
+     arts. Gold strokes on transparent; the surface sets the opacity. */
+  --lattice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96' fill='none' stroke='%23ecc65e' stroke-width='1'%3E%3Cpath d='M48 14 58 38 82 48 58 58 48 82 38 58 14 48 38 38Z'/%3E%3Cpath d='M24 24h48v48H24Z'/%3E%3Cpath d='M48 0v14M48 82v14M0 48h14M82 48h14'/%3E%3Cpath d='M0 0l24 24M96 0 72 24M0 96l24-24M96 96 72 72'/%3E%3C/svg%3E");
+
+  /* ---- Typography ------------------------------------------------------- */
+  --font-sans: "IBM Plex Sans Arabic", "Segoe UI", "Noto Sans Arabic", system-ui, -apple-system,
+    "Helvetica Neue", Arial, sans-serif;
+
+  --fs-hero: clamp(2.125rem, 1.3rem + 3.4vw, 3.75rem); /* 34 → 60 */
+  --fs-display: clamp(1.75rem, 1.28rem + 2.05vw, 2.5rem); /* 28 → 40 */
+  --fs-2xl: clamp(1.3rem, 1.16rem + 0.6vw, 1.55rem); /* 21 → 25 */
+  --fs-xl: 1.1875rem; /* 19 */
+  --fs-lg: 1.0625rem; /* 17 */
+  --fs-md: 0.9375rem; /* 15 — body floor */
+  --fs-sm: 0.875rem; /* 14 */
+  --fs-xs: 0.8125rem; /* 13 — smallest permitted */
+
+  --lh-tight: 1.25;
+  --lh-snug: 1.45;
+  --lh-normal: 1.7;
+
+  /* ---- Space (4px base) -------------------------------------------------- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-10: 2.5rem;
+  --sp-12: 3rem;
+  --sp-16: 4rem;
+
+  /* ---- Radii ------------------------------------------------------------- */
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-lg: 18px;
+  --r-xl: 28px;
+  --r-full: 999px;
+
+  /* ---- Layout ------------------------------------------------------------ */
+  --container: 1200px;
+  --gutter: clamp(1rem, 0.55rem + 2.2vw, 2rem);
+  --header-h: 68px;
+
+  /* ---- Motion ------------------------------------------------------------ */
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --dur-fast: 120ms;
+  --dur: 180ms;
+  --dur-slow: 260ms;
+
+  color-scheme: light;
+}
+
+/* ---- Dark theme ---------------------------------------------------------- */
+/* Light is the default for everyone. Dark is opt-in only, via the header
+   toggle, which stamps data-theme="dark" on <html>. The operating system's
+   preference is deliberately ignored. */
+
+:root[data-theme="dark"] {
+  --bg: #061c14;
+  --bg-alt: #08231a;
+  --surface: #0c2b20;
+  --surface-2: #103428;
+  --surface-sunken: #08231a;
+
+  --border: #1b4233;
+  --border-strong: #295645;
+
+  --ink: #eef4f0;
+  --ink-2: #abbeb4;
+  --ink-3: #84998e;
+  --ink-inverse: #04261b;
+
+  --accent: #1a7d59;
+  --accent-hover: #1f8d65;
+  --accent-active: #156a4b;
+  --accent-soft: rgba(47, 160, 118, 0.18);
+  --accent-ink: #ffffff;
+
+  --gold: #e6bf55;
+  --gold-soft: rgba(230, 191, 85, 0.14);
+  --gold-ink: #f0d58a;
+
+  --focus: #ecc65e;
+  --focus-halo: rgba(236, 198, 94, 0.26);
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 24px -12px rgba(0, 0, 0, 0.6);
+  --shadow-3: 0 2px 4px rgba(0, 0, 0, 0.35), 0 28px 56px -24px rgba(0, 0, 0, 0.8);
+  --shadow-sheet: 0 -12px 40px -12px rgba(0, 0, 0, 0.65);
+
+  --header-bg: rgba(8, 35, 26, 0.88);
+
+  --accent-tint-ink: #a5e3c8;
+  --shadow-accent: 0 10px 20px -12px rgba(0, 0, 0, 0.7);
+
+  --strong-bg: linear-gradient(135deg, #14654a, #0a4533);
+
+  --stage-bg: radial-gradient(90% 120% at 88% -10%, rgba(47, 138, 104, 0.4), transparent 60%),
+    radial-gradient(70% 90% at 0% 110%, rgba(222, 162, 14, 0.16), transparent 62%),
+    linear-gradient(165deg, #0b4735 0%, #073526 55%, #04261b 100%);
+
+  --seal-line: rgba(230, 191, 85, 0.36);
+  --seal-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(230, 191, 85, 0.12);
+  --highlight: rgba(230, 191, 85, 0.26);
+  --wa-icon: #25d366;
+
+  color-scheme: dark;
+}

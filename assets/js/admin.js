@@ -91,6 +91,7 @@ function post(payload) {
 /* -------------------------------------------------------------------------- */
 
 async function load() {
+  await loadLocalKeys();
   if (!state.endpoint) {
     message('أضف عنوان الخدمة أولًا (رابط /exec من النشر في Apps Script).', 'error');
     return;
@@ -172,7 +173,7 @@ function renderTable() {
         `${attempt.modelId} — ${attempt.modelTitle || ''}`,
         `${attempt.answered}/${attempt.total}`,
         score,
-        attempt.wrong || '—',
+        Array.isArray(attempt.wrong) ? attempt.wrong.join('، ') || '—' : attempt.wrong || '—',
       ];
       for (const value of cells) {
         const cell = document.createElement('td');
@@ -219,7 +220,13 @@ function detailFor(attempt) {
           line.className = 'admin-line';
           const chosen = attempt.answers[index];
           const correct = keys[index];
-          const isWrong = attempt.wrong.split('،').map((s) => Number(s.trim())).includes(index + 1);
+          const wrongList = Array.isArray(attempt.wrong)
+            ? attempt.wrong
+            : String(attempt.wrong ?? '')
+                .split('،')
+                .map((s) => s.trim())
+                .filter(Boolean);
+          const isWrong = wrongList.map(Number).includes(index + 1);
           line.dataset.mark = isWrong ? 'wrong' : 'right';
           line.textContent = `${index + 1}) ${question.q} — إجابته: ${
             chosen === undefined ? 'لم يُجب' : question.o[chosen]

@@ -195,6 +195,8 @@ const state = {
   attempt: null,
   cursor: 0,
   resumed: false,
+  passages: null,
+  passageShown: null,
 };
 
 const ui = {};
@@ -259,7 +261,31 @@ function paintSignedIn() {
   ui.signedName.textContent = state.student.email || state.student.name;
 }
 
+/**
+ * نص القطعة الخاص بالسؤال الحالي. يبقى مفتوحًا كما تركه القارئ ما دام السؤال من
+ * القطعة نفسها، ويُفتح تلقائيًا عند الانتقال إلى قطعة أخرى.
+ */
+function renderPassage() {
+  if (!ui.passageBox) return;
+  const data = state.passages;
+  const number = data?.map ? data.map[String(state.cursor)] : null;
+  const text = number && data.passages[number - 1] ? data.passages[number - 1] : '';
+  if (!text) {
+    ui.passageBox.hidden = true;
+    ui.passageText.textContent = '';
+    state.passageShown = null;
+    return;
+  }
+  ui.passageBox.hidden = false;
+  if (state.passageShown !== number) {
+    ui.passageText.textContent = text;
+    ui.passageBox.open = true;
+    state.passageShown = number;
+  }
+}
+
 function renderQuestion() {
+  renderPassage();
   const questions = state.model.questions;
   const index = Math.min(Math.max(state.cursor, 0), questions.length - 1);
   state.cursor = index;
@@ -685,6 +711,8 @@ function bind() {
   ui.summary = $('#summary');
   ui.tally = $('#tally');
   ui.note = $('#quizNote');
+  ui.passageBox = $('#passageBox');
+  ui.passageText = $('#passageText');
   ui.shareBtn = $('#shareBtn');
   ui.shareStatus = $('#shareStatus');
 
@@ -718,6 +746,10 @@ async function boot() {
     show('start');
     return;
   }
+
+  state.passages = await fetch(new URL(`../../data/passages/${encodeURIComponent(state.model.id || state.modelId)}.json`, import.meta.url))
+    .then((response) => (response.ok ? response.json() : null))
+    .catch(() => null);
 
   document.title = `${state.model.title} — المنار`;
   renderHead();

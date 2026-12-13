@@ -54,13 +54,23 @@ def save_store(store):
     STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
 
 
+def load_passages():
+    path = ROOT / 'data/suggested/passages.json'
+    if path.exists():
+        return json.loads(path.read_text(encoding='utf-8'))
+    return {}
+
+
 def cmd_batch(args):
     start = int(args[args.index('--from') + 1]) if '--from' in args else 1
     count = int(args[args.index('--count') + 1]) if '--count' in args else 5
     index = load_index()
+    passages = load_passages()
     for entry in index[start - 1:start - 1 + count]:
         model = load_model(entry['id'])
         print(f"# model {entry['id']} | {model['title']}")
+        for number, passage in enumerate(passages.get(entry['id'], []), start=1):
+            print(f"@ passage {number}: {passage}")
         for i, q in enumerate(model['questions']):
             print(f"[{entry['id']} {i}] {q['q']}")
             for j, option in enumerate(q['o']):

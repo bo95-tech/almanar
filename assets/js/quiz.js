@@ -580,6 +580,9 @@ async function boot() {
       state.attempt = saved;
       state.resumed = true;
       if (saved.finishedAt) {
+        // Reopening a finished attempt shows the same grade it got the first time.
+        const keys = await Keys.forModel(state.model.id).catch(() => null);
+        state.grade = Keys.grade(keys, saved.answers, state.model.questions.length);
         renderFinish();
         return;
       }

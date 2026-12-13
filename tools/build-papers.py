@@ -11,6 +11,7 @@
 import json
 import re
 import sys
+import zipfile
 from pathlib import Path
 
 from docx import Document
@@ -138,7 +139,41 @@ def build(models, keys_by_model, teacher, out_path, note=None, single=None):
         add_model(doc, model, keys_by_model.get(model['id'], {}), teacher, first=not started)
         started = True
     doc.save(out_path)
+    slim(out_path)
     return out_path
+
+
+
+def slim(path):
+    """يحذف أجزاء قالب Word غير الضرورية (stylesWithEffects والتصغير) فيصغر الملف كثيرًا.
+
+    الأجزاء المحذوفة اختيارية في OOXML، ويُحذف معها سطر العلاقة وإعلان النوع حتى
+    يبقى الملف سليمًا في Word وLibreOffice.
+    """
+    path = Path(path)
+    drop = {'word/stylesWithEffects.xml', 'docProps/thumbnail.jpeg'}
+    tmp = path.with_suffix('.slim')
+    with zipfile.ZipFile(path) as source, zipfile.ZipFile(tmp, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as target:
+        for item in source.infolist():
+            if item.filename in drop:
+                continue
+            data = source.read(item.filename)
+            if item.filename == '[Content_Types].xml':
+                text = data.decode('utf-8')
+                text = re.sub(r'<Override[^>]*PartName="/word/stylesWithEffects\.xml"[^>]*/>', '', text)
+                text = re.sub(r'<Override[^>]*PartName="/docProps/thumbnail\.jpeg"[^>]*/>', '', text)
+                data = text.encode('utf-8')
+            elif item.filename == 'word/_rels/document.xml.rels':
+                text = data.decode('utf-8')
+                text = re.sub(r'<Relationship[^>]*Target="stylesWithEffects\.xml"[^>]*/>', '', text)
+                data = text.encode('utf-8')
+            elif item.filename == '_rels/.rels':
+                text = data.decode('utf-8')
+                text = re.sub(r'<Relationship[^>]*Target="docProps/thumbnail\.jpeg"[^>]*/>', '', text)
+                data = text.encode('utf-8')
+            target.writestr(item, data)
+    tmp.replace(path)
+    return path
 
 
 def main():

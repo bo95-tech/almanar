@@ -361,6 +361,7 @@ function renderFinish() {
   );
 
   ui.note.hidden = false;
+  show('finish');
   if (grade) {
     ui.tally.innerHTML =
       `درجتك من مفاتيح الأستاذ: <b>${grade.score}</b> من ${grade.total}` +

@@ -239,7 +239,8 @@ function renderFinish() {
 
       const q = document.createElement('p');
       q.className = 'quiz-row__q';
-      q.textContent = `${index + 1}) ${question.q}`;
+      // The question text already carries its number («1) ثوب : جسم»).
+      q.textContent = question.q;
 
       const answer = document.createElement('p');
       answer.className = 'quiz-row__a';

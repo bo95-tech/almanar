@@ -146,6 +146,27 @@ const Keys = {
 };
 
 
+/**
+ * The results log: one row per finished attempt, kept on this device only.
+ * Nothing here needs an account, a number or a server.
+ */
+const Results = {
+  key: `${NS}:results`,
+  all() {
+    const rows = readJSON(this.key, []);
+    return Array.isArray(rows) ? rows : [];
+  },
+  add(row) {
+    const rows = this.all().filter(
+      (item) => !(item.modelId === row.modelId && item.finishedAt === row.finishedAt),
+    );
+    rows.push(row);
+    rows.sort((a, b) => String(b.finishedAt).localeCompare(String(a.finishedAt)));
+    writeJSON(this.key, rows.slice(0, 300));
+    return rows;
+  },
+};
+
 const Attempts = {
   key(studentId, modelId) {
     return `${NS}:attempt:${studentId}:${modelId}`;
@@ -294,6 +315,69 @@ function paintProgress() {
   ui.progressDone.textContent = `أُجيب ${done}`;
 }
 
+/**
+ * Sharing the result is a device-to-device action: the phone's own share sheet
+ * when it has one, otherwise the clipboard. No account and no number involved.
+ */
+function resultMessage() {
+  const name = state.attempt?.name || '';
+  const grade = state.grade;
+  const lines = [`نتيجتي في «المنار» — ${state.model.title}`];
+  if (name) lines.push(`الاسم: ${name}`);
+  if (grade) {
+    lines.push(`الدرجة: ${grade.score} من ${grade.total}`);
+    lines.push(grade.wrong.length ? `الأسئلة الخطأ: ${grade.wrong.join('، ')}` : 'لا أسئلة خطأ');
+  } else {
+    lines.push('لم يُصحَّح آليًا: لا يوجد مفتاح لهذا النموذج بعد.');
+  }
+  lines.push(location.href);
+  return lines.join('\n');
+}
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    // Older browsers: select the text in a hidden field and copy it.
+    try {
+      const box = document.createElement('textarea');
+      box.value = text;
+      box.setAttribute('readonly', '');
+      box.style.position = 'fixed';
+      box.style.opacity = '0';
+      document.body.append(box);
+      box.select();
+      const ok = document.execCommand('copy');
+      box.remove();
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+}
+
+async function shareResult() {
+  const text = resultMessage();
+  ui.shareStatus.hidden = false;
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: 'نتيجتي في المنار', text });
+      ui.shareStatus.textContent = 'فُتحت قائمة المشاركة على جهازك، ويمكنك إرسال النتيجة الآن.';
+      return;
+    } catch (error) {
+      if (error && error.name === 'AbortError') {
+        ui.shareStatus.textContent = 'أُلغيت المشاركة.';
+        return;
+      }
+    }
+  }
+  const copied = await copyText(text);
+  ui.shareStatus.textContent = copied
+    ? 'هذا الجهاز لا يعرض قائمة مشاركة، فنُسخ نص النتيجة — الصقه في واتساب أو تلجرام أو أي تطبيق.'
+    : `تعذّر النسخ تلقائيًا. هذا نص النتيجة لتنسخه بنفسك:\n${text}`;
+}
+
 function renderFinish() {
   const questions = state.model.questions;
   const answers = state.attempt.answers;
@@ -436,6 +520,16 @@ async function finishAttempt() {
     Remote.queue(state.attempt);
     await Remote.flush();
   }
+  Results.add({
+    name: state.attempt.name || '',
+    modelId: state.model.id,
+    modelTitle: state.model.title,
+    finishedAt: state.attempt.finishedAt,
+    score: state.grade ? state.grade.score : null,
+    total: state.grade ? state.grade.total : state.model.questions.length,
+    wrong: state.grade ? state.grade.wrong : [],
+  });
+  ui.shareStatus.hidden = true;
   renderFinish();
 }
 
@@ -538,6 +632,8 @@ function bind() {
   ui.summary = $('#summary');
   ui.tally = $('#tally');
   ui.note = $('#quizNote');
+  ui.shareBtn = $('#shareBtn');
+  ui.shareStatus = $('#shareStatus');
 
   $('#startForm').addEventListener('submit', startAttempt);
   ui.prevBtn.addEventListener('click', () => {
@@ -549,6 +645,7 @@ function bind() {
     renderQuestion();
   });
   ui.finishBtn.addEventListener('click', finishAttempt);
+  ui.shareBtn.addEventListener('click', shareResult);
   $('#restartBtn').addEventListener('click', restart);
 }
 

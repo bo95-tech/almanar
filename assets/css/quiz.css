@@ -338,3 +338,36 @@
   background: #fdeceb;
   color: #7c1a14;
 }
+
+/* ---------------------------------------------------------------- results */
+
+.results-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-block: 1.25rem;
+}
+
+.result-row {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line, #e3ddcf);
+  border-radius: 0.9rem;
+  background: var(--surface, #fffdf7);
+  text-decoration: none;
+  color: inherit;
+}
+
+.result-row:hover,
+.result-row:focus-visible {
+  border-color: var(--accent, #0f6b4f);
+}
+
+.result-row__title {
+  font-weight: 700;
+}
+
+.result-row__meta {
+  font-size: 0.9rem;
+  color: var(--muted, #6b6559);
+}

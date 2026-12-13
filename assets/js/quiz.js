@@ -340,7 +340,8 @@ function resultMessage() {
       const question = questions[number - 1];
       const chosen = answers[number - 1];
       const correct = keys[number - 1];
-      lines.push(`س${number}: ${question.q}`);
+      const qText = String(question.q).replace(/^\s*\(?\d+\)?\s*[-.)]?\s*/, '');
+      lines.push(`س${number}: ${qText}`);
       lines.push(`إجابتك: ${chosen === undefined ? 'لم تُجب' : question.o[chosen]}`);
       if (correct !== undefined && correct !== null) lines.push(`الصحيح: ${question.o[correct]}`);
     }

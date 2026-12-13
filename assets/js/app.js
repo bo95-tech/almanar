@@ -248,22 +248,29 @@ function unitNoun(n, unit) {
   return countPhrase(n, unit).replace(/^[\d٠-٩,،.\s]+/, '');
 }
 
+/** Every model opens the in-site quiz, never an outside form. */
 function examUrl(exam) {
-  if (exam.u) return exam.u;
-  if (exam.f) return `https://docs.google.com/forms/d/e/${exam.f}/viewform`;
-  return null;
+  return exam.u || `quiz.html?id=${exam.n}`;
 }
 
 function examShortUrl(exam) {
-  if (exam.s) return `https://forms.gle/${exam.s}`;
-  if (exam.su) return exam.su;
-  return examUrl(exam);
+  return absolute(examUrl(exam));
 }
 
-/** Defence in depth: never render a link that is not a plain https URL. */
+/** The same URL, spelled out, for anything copied to the clipboard. */
+function absolute(value) {
+  try {
+    return new URL(value, location.href).href;
+  } catch {
+    return value;
+  }
+}
+
+/** Defence in depth: https, or a page of this same site. */
 function isSafeUrl(value) {
   try {
-    return new URL(value).protocol === 'https:';
+    const url = new URL(value, location.href);
+    return url.protocol === 'https:' || url.origin === location.origin;
   } catch {
     return false;
   }
@@ -575,6 +582,9 @@ function buildCard(exam) {
   const cta = $('.card__cta', node);
   if (url && isSafeUrl(url)) {
     cta.href = url;
+    // The quiz is part of the site, so it opens in this tab, not a new one.
+    cta.removeAttribute('target');
+    cta.removeAttribute('rel');
   } else {
     // A record with no usable link is never offered as an active exam.
     cta.replaceWith(

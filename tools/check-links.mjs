@@ -2,13 +2,14 @@
 /**
  * Link checker for the published dataset.
  *
- *   node tools/check-links.mjs --offline        structure only (used by `npm run verify`)
- *   node tools/check-links.mjs                  also probes every URL over the network
- *   node tools/check-links.mjs --limit 25       probe only the first N (quick sample)
+ *   node tools/check-links.mjs            every model link resolves to a model file
+ *   node tools/check-links.mjs --offline  same check (kept for the old command)
  *
- * The network pass is deliberately NOT part of `npm run verify` or CI: 300+
- * outbound requests to Google Forms is slow and rate-limited. Run it manually
- * after replacing the source export.
+ * Since the quiz moved inside the site, a "link" is no longer an outside URL:
+ * it is `quiz.html?id=<id>`, and the thing to validate is that the id exists in
+ * data/models/index.json, that its file is there, and that it actually holds
+ * questions. The second half of the check greps the built site for any leftover
+ * link to the old Google Forms.
  */
 
 import fs from 'node:fs';
@@ -16,113 +17,87 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const { exams } = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/exams.json'), 'utf8'));
+const { exams, batches = [] } = JSON.parse(
+  fs.readFileSync(path.join(ROOT, 'assets/data/exams.json'), 'utf8'),
+);
+const { models } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/models/index.json'), 'utf8'));
+const known = new Map(models.map((model) => [model.id, model]));
 
-const args = process.argv.slice(2);
-const offline = args.includes('--offline');
-const limitFlag = args.indexOf('--limit');
-const limit = limitFlag !== -1 ? Number(args[limitFlag + 1]) : Infinity;
-const CONCURRENCY = 8;
-
-const fullUrl = (e) => e.u || (e.f ? `https://docs.google.com/forms/d/e/${e.f}/viewform` : null);
-const shortUrl = (e) => e.su || (e.s ? `https://forms.gle/${e.s}` : null);
-
-/* ---------------------------------- structure ---------------------------- */
-
-console.log(`checking ${exams.length} records\n`);
-
-const structural = [];
+const ROUTE = /^quiz\.html\?id=([A-Za-z0-9-]+)$/;
+const problems = [];
 const seen = new Set();
 
-for (const exam of exams) {
-  const url = fullUrl(exam);
-  const label = `#${exam.n}`;
+const links = [
+  ...exams.map((exam) => ({ label: `#${exam.n}`, url: exam.u })),
+  ...batches.flatMap((batch) =>
+    (batch.items ?? []).map((item) => ({ label: `${batch.id} #${item.n}`, url: item.u })),
+  ),
+];
 
+console.log(`checking ${links.length} model links\n`);
+
+for (const { label, url } of links) {
   if (!url) {
-    structural.push(`${label} has no resolvable URL`);
+    problems.push(`${label} has no link`);
     continue;
   }
-  let parsed;
-  try {
-    parsed = new URL(url);
-  } catch {
-    structural.push(`${label} builds an unparseable URL: ${url}`);
+  const match = ROUTE.exec(url);
+  if (!match) {
+    problems.push(`${label} does not point at the in-site quiz: ${url}`);
     continue;
   }
-  if (parsed.protocol !== 'https:') structural.push(`${label} is not https: ${url}`);
-  if (seen.has(url)) structural.push(`${label} duplicates an earlier URL`);
-  seen.add(url);
+  const id = match[1];
+  if (seen.has(id)) problems.push(`${label} repeats model ${id}`);
+  seen.add(id);
 
-  const short = shortUrl(exam);
-  if (short) {
-    try {
-      if (new URL(short).protocol !== 'https:') structural.push(`${label} short link is not https`);
-    } catch {
-      structural.push(`${label} has an unparseable short link: ${short}`);
-    }
+  const entry = known.get(id);
+  if (!entry) {
+    problems.push(`${label} points at a model that is not in the index: ${id}`);
+    continue;
   }
-}
-
-if (structural.length) {
-  console.log('structural problems:');
-  structural.forEach((m) => console.log(`  ! ${m}`));
-} else {
-  console.log('structure: all records resolve to a unique https URL');
-}
-
-if (offline) {
-  console.log('\n(--offline: skipped the network pass)');
-  process.exit(structural.length ? 1 : 0);
-}
-
-/* ---------------------------------- network ------------------------------ */
-
-const targets = exams.slice(0, Number.isFinite(limit) ? limit : exams.length);
-console.log(`\nprobing ${targets.length} URLs (concurrency ${CONCURRENCY})...\n`);
-
-const failures = [];
-let done = 0;
-
-async function probe(exam) {
-  const url = fullUrl(exam);
+  const file = path.join(ROOT, 'data', 'models', `${id}.json`);
+  if (!fs.existsSync(file)) {
+    problems.push(`${label} has no model file: ${id}.json`);
+    continue;
+  }
   try {
-    const response = await fetch(url, {
-      method: 'GET',
-      redirect: 'follow',
-      headers: { 'user-agent': 'Mozilla/5.0 (link-check)' },
-      signal: AbortSignal.timeout(20000),
-    });
-    // A retired Google Form still answers 200 but says so in the body.
-    if (!response.ok) {
-      failures.push(`#${exam.n} HTTP ${response.status} — ${exam.t}`);
-    } else {
-      const body = await response.text();
-      if (/الاستمارة غير موجودة|Form not found|قد تم إغلاق|no longer accepting/i.test(body)) {
-        failures.push(`#${exam.n} form appears closed or missing — ${exam.t}`);
-      }
+    const model = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (!Array.isArray(model.questions) || model.questions.length === 0) {
+      problems.push(`${label} has a model file with no questions: ${id}.json`);
+    } else if (model.questions.some((q) => !q.q || !Array.isArray(q.o) || q.o.length === 0)) {
+      problems.push(`${label} has a malformed question: ${id}.json`);
     }
   } catch (error) {
-    failures.push(`#${exam.n} request failed (${error.name}) — ${exam.t}`);
-  }
-  done += 1;
-  if (done % 25 === 0 || done === targets.length) {
-    process.stdout.write(`  ${done}/${targets.length}\n`);
+    problems.push(`${label} model file does not parse: ${id}.json (${error.message})`);
   }
 }
 
-const queue = targets.slice();
-await Promise.all(
-  Array.from({ length: CONCURRENCY }, async () => {
-    while (queue.length) await probe(queue.shift());
-  }),
-);
+/* No page may still send a student to the old forms. */
+const built = fs
+  .readdirSync(ROOT)
+  .filter((file) => /\.(html|txt|xml|json)$/.test(file))
+  .map((file) => path.join(ROOT, file))
+  .concat(
+    ['assets/js', 'assets/data'].flatMap((dir) =>
+      fs
+        .readdirSync(path.join(ROOT, dir))
+        .filter((file) => /\.(js|json)$/.test(file))
+        .map((file) => path.join(ROOT, dir, file)),
+    ),
+  );
 
-console.log('');
-if (failures.length) {
-  console.log(`${failures.length} link problem(s):`);
-  failures.forEach((m) => console.log(`  ! ${m}`));
-} else {
-  console.log('network: every probed form responded successfully');
+const FORBIDDEN = /docs\.google\.com|forms\.gle/i;
+for (const file of built) {
+  if (FORBIDDEN.test(fs.readFileSync(file, 'utf8'))) {
+    problems.push(`${path.relative(ROOT, file)} still links to the old Google Forms`);
+  }
 }
 
-process.exit(structural.length || failures.length ? 1 : 0);
+if (problems.length) {
+  console.log('problems:');
+  problems.forEach((message) => console.log(`  ! ${message}`));
+  process.exit(1);
+}
+
+console.log(`structure: every link opens the in-site quiz, ${seen.size} models on disk`);
+console.log('no page or data file links to the old Google Forms');

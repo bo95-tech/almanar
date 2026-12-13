@@ -74,9 +74,15 @@ const GOOGLE_FORM_RE =
   /^https:\/\/docs\.google\.com\/forms\/d\/e\/([A-Za-z0-9_-]{20,})\/viewform(?:\?.*)?$/;
 const SHORT_RE = /^https:\/\/forms\.gle\/([A-Za-z0-9]{5,})$/;
 
+/** The in-site quiz route every model now points at. */
+const QUIZ_ROUTE_RE = /^quiz\.html\?id=[A-Za-z0-9-]+$/;
+
 function safeHttpsUrl(value) {
+  const raw = String(value ?? '');
+  // A model opens the quiz on this site, so a same-site route is a valid link.
+  if (QUIZ_ROUTE_RE.test(raw)) return raw;
   try {
-    const u = new URL(String(value));
+    const u = new URL(raw);
     return u.protocol === 'https:' ? u.href : null;
   } catch {
     return null;
@@ -271,8 +277,8 @@ ${key.updated ? `- آخر مراجعة للقائمة: ${key.updated}\n` : ''}`
 - صاحب الموقع ومعدّ النماذج: الأستاذ محمد داود، مدرّب القدرات.
 - النماذج مجانية بالكامل، ولا تحتاج إلى تسجيل دخول أو اشتراك.
 - لكل نموذج غالبًا 13 سؤالًا، والعدد مكتوب على بطاقة كل نموذج.
-- النماذج مستضافة على Google Forms وتُفتح في تبويب جديد، ويطلب كل نموذج كلمة مرور في صفحته الأولى.
-- الموقع لا يجمع أي بيانات عن الطلاب، والإجابات تُسجَّل داخل Google Forms.
+- كل نموذج يُفتح داخل الموقع نفسه، ويكتب الطالب اسمه الكامل قبل السؤال الأول.
+- الموقع لا يجمع أي بيانات عن الطلاب: الاسم والتقدّم والإجابات محفوظة على جهاز الطالب.
 
 ## الموقع
 
@@ -290,7 +296,7 @@ ${keySection}
 - [الأستاذ محمد داود](__SITE_URL__teacher.html): نبذة عنه، ومنهج الموقع، وأسئلة شائعة.
 - [نماذج تجميعات اللفظي](__SITE_URL__): كل النماذج مع البحث والتصفية ومتابعة التقدّم.
 - [فهرس النماذج](__SITE_URL__forms.html): عناوين النماذج كلها في صفحة واحدة ثابتة، مع تمييز «الأكثر تكرارًا».
-- [عن المنصة](__SITE_URL__about.html): طريقة الاستخدام، وكلمة مرور النماذج، وأسئلة شائعة.
+- [عن المنصة](__SITE_URL__about.html): طريقة الاستخدام، وحلّ النموذج داخل الموقع، وأسئلة شائعة.
 - [النسخة الكاملة لهذا الملف](__SITE_URL__llms-full.txt): هذا الملخّص مع الأسئلة الشائعة وقائمة عناوين النماذج كلها.
 
 ## ملاحظات
@@ -304,8 +310,9 @@ ${keySection}
 Al-Manar ("المنار") is an Arabic-language study site that publishes ${total} free online practice
 forms for the verbal section of Saudi Arabia's General Aptitude Test (Qudurat / GAT),
 ${perFormEnglish}. The forms are compiled by Muhammad Dawood (الأستاذ محمد داود), a Qudurat
-trainer, and are hosted on Google Forms; each form asks for a password on its first page. No
-sign-up is required, progress is stored in the student's own browser, and the site is not
+trainer, and are taken inside the site itself: the student writes his full name, then answers
+question by question. No sign-up is required, progress is stored in the student's own browser,
+and the site is not
 affiliated with, employed by or endorsed by the National Center for Assessment (Qiyas). Last
 updated ${updated}.${
     key

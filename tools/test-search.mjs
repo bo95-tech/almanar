@@ -44,8 +44,8 @@ assert(
   exams.every((e) => !e.f || /^[A-Za-z0-9_-]+$/.test(e.f)),
 );
 assert(
-  'explicit urls are https',
-  exams.every((e) => !e.u || e.u.startsWith('https://')),
+  'every model opens the in-site quiz',
+  exams.every((e) => !e.u || /^quiz\.html\?id=[A-Za-z0-9-]+$/.test(e.u)),
 );
 
 console.log('\nexact and partial matching');

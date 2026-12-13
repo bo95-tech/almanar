@@ -77,12 +77,17 @@ function isSafeUrl(value) {
   }
 }
 function formUrl(item) {
-  const url = item.u || (item.f ? `https://docs.google.com/forms/d/e/${item.f}/viewform` : null);
+  const url = item.u || null;
   return url && isSafeUrl(url) ? url : null;
 }
 function shortUrl(item) {
-  const url = item.s ? `https://forms.gle/${item.s}` : item.su || formUrl(item);
-  return url && isSafeUrl(url) ? url : null;
+  const url = formUrl(item);
+  if (!url) return null;
+  try {
+    return new URL(url, location.href).href;
+  } catch {
+    return null;
+  }
 }
 
 /* ---- markup ----------------------------------------------------------------- */
@@ -176,6 +181,8 @@ function buildCard(template, batch, item) {
   const copy = node.querySelector('.card__copy');
   if (url) {
     cta.href = url;
+    cta.removeAttribute('target');
+    cta.removeAttribute('rel');
     const opened = () => {
       if (ticked(batch.id, item.n)) return;
       setTick(batch.id, item.n, true);

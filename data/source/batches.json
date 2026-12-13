@@ -14,417 +14,279 @@
         {
           "n": 1,
           "title": "القهوة",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeiDZ65xjH0lMnoIwU2cghETYoHYOf9Chx4nPkC384qJEWNCA/viewform",
-          "short": "https://forms.gle/rbWhGNzkpqLW9HTu9",
-          "questions": 14,
-          "graded": 10,
-          "verify": 4
+          "url": "quiz.html?id=6dec-1",
+          "questions": 14
         },
         {
           "n": 2,
           "title": "ترتيب الأولويات",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeVaykcPbI7aAXEQiRHgJ93_xd3BAVVHjWizBOSdPq1RPF-Ow/viewform",
-          "short": "https://forms.gle/313LwhHoikVPsJj89",
-          "questions": 13,
-          "graded": 12,
-          "verify": 1
+          "url": "quiz.html?id=6dec-2",
+          "questions": 13
         },
         {
           "n": 3,
           "title": "الحِلم",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSc16WQQ0J7OrJHzKWLlS61Tt7MkuotvL55QK-c1D6_YgDmtsQ/viewform",
-          "short": "https://forms.gle/HncJyNfr9vUuXQMM9",
-          "questions": 13,
-          "graded": 13,
-          "verify": 3
+          "url": "quiz.html?id=6dec-3",
+          "questions": 13
         },
         {
           "n": 4,
           "title": "الأندلس",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQ9jX9cYjSYbsFdpeI4UKecXmV10RRgafeieyDBO3WWHb-wQ/viewform",
-          "short": "https://forms.gle/SyUZ9mh4Pwpe2i819",
-          "questions": 11,
-          "graded": 9,
-          "verify": 0
+          "url": "quiz.html?id=6dec-4",
+          "questions": 11
         },
         {
           "n": 5,
           "title": "مرض الباركينسون",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScvTJ3Rw5nBHeqw7O0YcCoe8Th0w1x-jcXZNltz_p4vteNJ2A/viewform",
-          "short": "https://forms.gle/WETEbt7Za6YfEPuo9",
-          "questions": 13,
-          "graded": 13,
-          "verify": 1
+          "url": "quiz.html?id=6dec-5",
+          "questions": 13
         },
         {
           "n": 6,
           "title": "الغلاف الجوي",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSetSHmCob3T_SexuR9W5jLmykAmnGqsV5S0FnMuDHSMArwQUg/viewform",
-          "short": "https://forms.gle/2mxEsmAo4vHyTdyA9",
-          "questions": 12,
-          "graded": 8,
-          "verify": 1
+          "url": "quiz.html?id=6dec-6",
+          "questions": 12
         },
         {
           "n": 7,
           "title": "العطف واللين",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScOYqljEyEEgpccnexmXwhJ8-qqJ1a8yxP3YvhB__Ay4J96kQ/viewform",
-          "short": "https://forms.gle/ee4TN8HKM5E5qWwv8",
-          "questions": 12,
-          "graded": 9,
-          "verify": 4
+          "url": "quiz.html?id=6dec-7",
+          "questions": 12
         },
         {
           "n": 8,
           "title": "المهارات",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdd4diZlJhkjkyY4__LcTslnWqO-xSv28wU42sKrXExeoYLFw/viewform",
-          "short": "https://forms.gle/cnqF3m3r6Tz4B3YSA",
-          "questions": 12,
-          "graded": 9,
-          "verify": 2
+          "url": "quiz.html?id=6dec-8",
+          "questions": 12
         },
         {
           "n": 9,
           "title": "مجمع الملك فهد",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQqWe3Xr4gCbGQhg2P4VBNBO_thI9MUjmwG9P4xAMGhFV4eQ/viewform",
-          "short": "https://forms.gle/JKvV3PHeAGAHHSC3A",
-          "questions": 14,
-          "graded": 13,
-          "verify": 4
+          "url": "quiz.html?id=6dec-9",
+          "questions": 14
         },
         {
           "n": 10,
           "title": "السراب",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdWYzF_zUkGz_zNiYHYY8uunpzLJwzpXpXVyqEQDIK41YU_SA/viewform",
-          "short": "https://forms.gle/FdTMNWmriLZ4YwHz6",
-          "questions": 11,
-          "graded": 7,
-          "verify": 1
+          "url": "quiz.html?id=6dec-10",
+          "questions": 11
         },
         {
           "n": 11,
           "title": "تحفيظ القرآن",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD7gC5FFJAmswGIsF1qi2I00bIhulB-H9xAzYjOxggfOmQeA/viewform",
-          "short": "https://forms.gle/5M5xmYL4fXxvLqAz5",
-          "questions": 14,
-          "graded": 8,
-          "verify": 3
+          "url": "quiz.html?id=6dec-11",
+          "questions": 14
         },
         {
           "n": 12,
           "title": "تاريخ المملكة",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScpe5lAeCUjFHHicl1gz94zb5aapG6erTow9PKHVzhRvGPUYA/viewform",
-          "short": "https://forms.gle/YhFLeAcVxPXFicxW6",
-          "questions": 16,
-          "graded": 14,
-          "verify": 0
+          "url": "quiz.html?id=6dec-12",
+          "questions": 16
         },
         {
           "n": 13,
           "title": "الضباب",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdOvT8Fqp29sBK7REnCmPsEpx_RxgJQV_QGV6hIYrYgi7G0bg/viewform",
-          "short": "https://forms.gle/oaYUTsNTyMfTneX67",
-          "questions": 14,
-          "graded": 13,
-          "verify": 4
+          "url": "quiz.html?id=6dec-13",
+          "questions": 14
         },
         {
           "n": 14,
           "title": "الاجتماعية",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1n3RDBMPcY-RcauBTO2v5OHhH3ol7UNZF0AJtuyhAQKEzVQ/viewform",
-          "short": "https://forms.gle/S5E8s183ULgGoucz9",
-          "questions": 13,
-          "graded": 10,
-          "verify": 2
+          "url": "quiz.html?id=6dec-14",
+          "questions": 13
         },
         {
           "n": 15,
           "title": "جبل طويق",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf_E4DE1hW-1loaX2xz0vQrzIe9e565llRj1JN91id2ulKC4g/viewform",
-          "short": "https://forms.gle/Z5fm1yFoHdkwdjk1A",
-          "questions": 14,
-          "graded": 11,
-          "verify": 1
+          "url": "quiz.html?id=6dec-15",
+          "questions": 14
         },
         {
           "n": 16,
           "title": "رحلة النجاح",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdWeoUqSZg3IVQ6SNGK5heHq5e1fS_8lTPq7h63lKRfp-W-9w/viewform",
-          "short": "https://forms.gle/dQyByAxnE1vuN1Xv8",
-          "questions": 11,
-          "graded": 5,
-          "verify": 2
+          "url": "quiz.html?id=6dec-16",
+          "questions": 11
         },
         {
           "n": 17,
           "title": "تربية الطفل",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSechmgeDKzFPmSBOCX1U9nI9O_pwPMU1vVhn2qbFzyZld5AJQ/viewform",
-          "short": "https://forms.gle/YMZU12Uf9PWfkUFfA",
-          "questions": 16,
-          "graded": 11,
-          "verify": 0
+          "url": "quiz.html?id=6dec-17",
+          "questions": 16
         },
         {
           "n": 18,
           "title": "المثقف",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVmRV652JaYNXgFylE44Puq-_sD7P7Sif8Bh5ndE6-5OWMZQ/viewform",
-          "short": "https://forms.gle/x1dPDSwbuttgGXMR7",
-          "questions": 11,
-          "graded": 8,
-          "verify": 2
+          "url": "quiz.html?id=6dec-18",
+          "questions": 11
         },
         {
           "n": 19,
           "title": "التواضع",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdmhp5RtM4rkSG2FJlrV26a9oYNWEQ_GNuAR8C-mva1BxT2kQ/viewform",
-          "short": "https://forms.gle/EeRbH1iJPmBeJxa6A",
-          "questions": 9,
-          "graded": 7,
-          "verify": 0
+          "url": "quiz.html?id=6dec-19",
+          "questions": 9
         },
         {
           "n": 20,
           "title": "التفكير",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf6wtpyIzIQqk1a91KIwTj_mmgDed2Hd2UcVsR9yh-K80PuRQ/viewform",
-          "short": "https://forms.gle/8dm9EnoPEfwKf4vJA",
-          "questions": 9,
-          "graded": 4,
-          "verify": 2
+          "url": "quiz.html?id=6dec-20",
+          "questions": 9
         },
         {
           "n": 21,
           "title": "مخترع المكنسة",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdmNn-PGd0P3ZPtwM5kbrz5Rr7x_DGMebjStTk8NZOZMh01fQ/viewform",
-          "short": "https://forms.gle/61yz1LcYpEyqfG4t5",
-          "questions": 5,
-          "graded": 5,
-          "verify": 0
+          "url": "quiz.html?id=6dec-21",
+          "questions": 5
         },
         {
           "n": 22,
           "title": "تأجيل الأعمال",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfRUFaExmxjYjeYClv7bfYUyiWsHFC276OsP7_00b2ONRig9g/viewform",
-          "short": "https://forms.gle/CuJSfU21Nn3koS737",
-          "questions": 6,
-          "graded": 4,
-          "verify": 1
+          "url": "quiz.html?id=6dec-22",
+          "questions": 6
         },
         {
           "n": 23,
           "title": "الإيثار",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMzM7Rc3ZCabnZWegf1TCl2H5QrY__ZQGW4PirkgdN6lOuOg/viewform",
-          "short": "https://forms.gle/vx6wxewNjsvHEYXx6",
-          "questions": 8,
-          "graded": 4,
-          "verify": 1
+          "url": "quiz.html?id=6dec-23",
+          "questions": 8
         },
         {
           "n": 24,
           "title": "الجلود",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf8s2AgWE4ecqh-7J19U4kqzvRfNZwxxXcaaYO0aqMe4Y5Uyg/viewform",
-          "short": "https://forms.gle/dCt7nsyQj5csuUn58",
-          "questions": 13,
-          "graded": 5,
-          "verify": 0
+          "url": "quiz.html?id=6dec-24",
+          "questions": 13
         },
         {
           "n": 25,
           "title": "رواسي الجبال",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdRt01mj2RuepIgFYgMr6tP8Di9FLaoPV67c8rKTuyGWiHNDQ/viewform",
-          "short": "https://forms.gle/xAuwP28TUbSWbWmj6",
-          "questions": 11,
-          "graded": 8,
-          "verify": 1
+          "url": "quiz.html?id=6dec-25",
+          "questions": 11
         },
         {
           "n": 26,
           "title": "النقد",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfGbgKN3b7onlMBZ_Zd4RWf0fqLUmcw1AM6_X5u4mzTeiNCFA/viewform",
-          "short": "https://forms.gle/BuhtfFMmZhYUGgrL7",
-          "questions": 9,
-          "graded": 4,
-          "verify": 3
+          "url": "quiz.html?id=6dec-26",
+          "questions": 9
         },
         {
           "n": 27,
           "title": "القلق",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeh6Urm0uYqk8wW0oeyVAsw0WAVUA04ap_DVraPYqSNNiVzxw/viewform",
-          "short": "https://forms.gle/J2qtZXGZEB4zPudW6",
-          "questions": 13,
-          "graded": 6,
-          "verify": 0
+          "url": "quiz.html?id=6dec-27",
+          "questions": 13
         },
         {
           "n": 28,
           "title": "إسماعيل الجزري",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeRo1IgFyB05u6fPiMb6yMk2AIWq0iPRabIz0B_TkwyQ-rLmA/viewform",
-          "short": "https://forms.gle/J1HaYtKXFAvo73jdA",
-          "questions": 9,
-          "graded": 4,
-          "verify": 0
+          "url": "quiz.html?id=6dec-28",
+          "questions": 9
         },
         {
           "n": 29,
           "title": "المروءة",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScAmZ1VSaIpM5tMw0iFQk2a6DN0cOqsnCNfMQW4CXpLBIUvCQ/viewform",
-          "short": "https://forms.gle/6oPrbd7RSmBx68yp7",
-          "questions": 12,
-          "graded": 8,
-          "verify": 1
+          "url": "quiz.html?id=6dec-29",
+          "questions": 12
         },
         {
           "n": 30,
           "title": "الأنبياء",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZZVMAFlP_wegTB37iVxDm2ZpP_DBOAu--rRemg8VwVHSzbQ/viewform",
-          "short": "https://forms.gle/hdVtuDxxn5aTWEk4A",
-          "questions": 12,
-          "graded": 6,
-          "verify": 2
+          "url": "quiz.html?id=6dec-30",
+          "questions": 12
         },
         {
           "n": 31,
           "title": "الكمبيوتر",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbz1XdyuFP8vHiMy6pxPLZMkjouKLUNsaW6vaJ4xKb6qnOCw/viewform",
-          "short": "https://forms.gle/dfiKEn2LsgWhSB2W8",
+          "url": "quiz.html?id=6dec-31",
           "questions": 1,
-          "graded": 0,
-          "verify": 0,
           "pending": true
         },
         {
           "n": 32,
           "title": "وسائل حماية البيئة",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScER0fcAskaTAmEfvXRQWnR6RRPyvI3LjaW5hXpHERPi7eI4A/viewform",
-          "short": "https://forms.gle/nVkmMFDnGYvhoCt8A",
-          "questions": 11,
-          "graded": 8,
-          "verify": 3
+          "url": "quiz.html?id=6dec-32",
+          "questions": 11
         },
         {
           "n": 33,
           "title": "النظام البيئي",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScf9H-HIX6NQx2X5hKahc0srSum80SdNWNBEbgDKxZ0OuI1vg/viewform",
-          "short": "https://forms.gle/c2ZWQj6Ae2dnjKzs8",
-          "questions": 8,
-          "graded": 3,
-          "verify": 2
+          "url": "quiz.html?id=6dec-33",
+          "questions": 8
         },
         {
           "n": 34,
           "title": "التأجيل والتسويف",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSccKAHHuEC6LaPdPO8cjWReUfkxt_t0969O15-edljCF96hOQ/viewform",
-          "short": "https://forms.gle/64hi4xSoKPGPRsJF8",
-          "questions": 7,
-          "graded": 2,
-          "verify": 0
+          "url": "quiz.html?id=6dec-34",
+          "questions": 7
         },
         {
           "n": 35,
           "title": "توجيه الأبناء وتربيتهم",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSe0IwTB-1QpB2GbTXm2yDvy8YTYHuZQYn9qNGj9QMJiqSlqjg/viewform",
-          "short": "https://forms.gle/NS7KQAuPhP3b1duN9",
-          "questions": 8,
-          "graded": 2,
-          "verify": 2
+          "url": "quiz.html?id=6dec-35",
+          "questions": 8
         },
         {
           "n": 36,
           "title": "ألم الماضي",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnjQk3MXgS7y2CgNSxvbAc29m33xinuu5uv1QwqUa42f3Vyw/viewform",
-          "short": "https://forms.gle/Tx37pwy1Unb7mAtZ6",
-          "questions": 5,
-          "graded": 3,
-          "verify": 0
+          "url": "quiz.html?id=6dec-36",
+          "questions": 5
         },
         {
           "n": 37,
           "title": "الزيت والضوء ومصعب بن عمير",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM1iuhTT-s2K2Nh-cWT4LA0MpSiuBwklahg4DQBzaJdviKcQ/viewform",
-          "short": "https://forms.gle/KaWyQbQpf3ePq9qWA",
-          "questions": 10,
-          "graded": 10,
-          "verify": 2
+          "url": "quiz.html?id=6dec-37",
+          "questions": 10
         },
         {
           "n": 38,
           "title": "الطنبوري والاستراتيجيات التعليمية",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSe621R2tizP9qhJ1SoYUW-MimKE4Fj6Dm6EgUDTmWdQow6XGw/viewform",
-          "short": "https://forms.gle/JjXHPxgmpqS6MBFg9",
-          "questions": 3,
-          "graded": 3,
-          "verify": 0
+          "url": "quiz.html?id=6dec-38",
+          "questions": 3
         },
         {
           "n": 39,
           "title": "الكسوف والخسوف",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfiNVfUwu8dLeSvsdLaEGcyXBLFne8Na5a1ofTlOpiT5WdhZw/viewform",
-          "short": "https://forms.gle/g53ohFuQtDKEftKi6",
-          "questions": 6,
-          "graded": 6,
-          "verify": 0
+          "url": "quiz.html?id=6dec-39",
+          "questions": 6
         },
         {
           "n": 40,
           "title": "الظروف",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf2Eb0g8vePzv5h9HTRJtG7wMS-qJH9O1-_kVwZcYBgungY4g/viewform",
-          "short": "https://forms.gle/pGxECH57ggw41uz98",
-          "questions": 2,
-          "graded": 2,
-          "verify": 1
+          "url": "quiz.html?id=6dec-40",
+          "questions": 2
         },
         {
           "n": 41,
           "title": "سور الصين وتنقية الهواء",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSes4uXr8yWjtIztlBsuxuPdQzwIg0Hr0tf1Sc6ssp5GAvhbDg/viewform",
-          "short": "https://forms.gle/fSp2ZGAmT4yNnTV39",
-          "questions": 6,
-          "graded": 6,
-          "verify": 0
+          "url": "quiz.html?id=6dec-41",
+          "questions": 6
         },
         {
           "n": 42,
           "title": "الضفدع",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLScIrVrF-0L-pDw-zlzo9mBwcw585WiPVnV5N2a2w6srCpeIyw/viewform",
-          "short": "https://forms.gle/KKjcmHAUX3cdu3U8A",
-          "questions": 3,
-          "graded": 3,
-          "verify": 0
+          "url": "quiz.html?id=6dec-42",
+          "questions": 3
         },
         {
           "n": 43,
           "title": "التلوث البحري",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSckfLKWs28Ah32KyPqx74_FAiCAXEtAOMIB9SPQ1DiI2ao2XQ/viewform",
-          "short": "https://forms.gle/BnNKfBPxWD6BVuA48",
-          "questions": 2,
-          "graded": 2,
-          "verify": 0
+          "url": "quiz.html?id=6dec-43",
+          "questions": 2
         },
         {
           "n": 44,
           "title": "مسببات الهم",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzHqr0n-01fHNixhRbwDIvfzpVxXO0iOtaaurmH7CsXHFWiA/viewform",
-          "short": "https://forms.gle/8g4tn9N4EU5u8HYWA",
-          "questions": 10,
-          "graded": 8,
-          "verify": 2
+          "url": "quiz.html?id=6dec-44",
+          "questions": 10
         },
         {
           "n": 45,
           "title": "العادات",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSduqY4wUSSd04usi4_9ZRzyHUSvArvL5E4vkGx9Bv1DIZ4sGg/viewform",
-          "short": "https://forms.gle/axiHtEwXDEiqRJ4H7",
-          "questions": 8,
-          "graded": 4,
-          "verify": 1
+          "url": "quiz.html?id=6dec-45",
+          "questions": 8
         },
         {
           "n": 46,
           "title": "الأخلاق والأسلوب",
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVYPm6QCMyqsCElrYeUaiDmODaE4nrgdyKQtUIEHxeR3g94Q/viewform",
-          "short": "https://forms.gle/9fXzAUiwJ7NzqLqp6",
-          "questions": 8,
-          "graded": 7,
-          "verify": 5
+          "url": "quiz.html?id=6dec-46",
+          "questions": 8
         }
       ]
     }

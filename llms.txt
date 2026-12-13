@@ -8,13 +8,13 @@
 - صاحب الموقع ومعدّ النماذج: الأستاذ محمد داود، مدرّب القدرات.
 - النماذج مجانية بالكامل، ولا تحتاج إلى تسجيل دخول أو اشتراك.
 - لكل نموذج غالبًا 13 سؤالًا، والعدد مكتوب على بطاقة كل نموذج.
-- النماذج مستضافة على Google Forms وتُفتح في تبويب جديد، ويطلب كل نموذج كلمة مرور في صفحته الأولى.
-- الموقع لا يجمع أي بيانات عن الطلاب، والإجابات تُسجَّل داخل Google Forms.
+- كل نموذج يُفتح داخل الموقع نفسه، ويكتب الطالب اسمه الكامل قبل السؤال الأول.
+- الموقع لا يجمع أي بيانات عن الطلاب: الاسم والتقدّم والإجابات محفوظة على جهاز الطالب.
 
 ## الموقع
 
 - عدد النماذج: 316 نموذجًا إلكتروني مجاني من تجميعات اللفظي.
-- عدد أسئلة النموذج: 13 في أغلب النماذج، ومن 2 إلى 16 في بعضها (بإجمالي 4027 سؤالًا).
+- عدد أسئلة النموذج: 13 في أغلب النماذج، ومن 2 إلى 16 في بعضها (بإجمالي 3829 سؤالًا).
 - بحث بالاسم أو بالرقم، وتصفية، ومتابعة تقدّم محفوظة على جهاز الطالب.
 - 158 قسمًا منها مُعلَّمة بأنها «الأكثر تكرارًا»، ولها مفتاح تصفية مستقل.
 - بدون تسجيل دخول.
@@ -33,7 +33,7 @@
 - [الأستاذ محمد داود](__SITE_URL__teacher.html): نبذة عنه، ومنهج الموقع، وأسئلة شائعة.
 - [نماذج تجميعات اللفظي](__SITE_URL__): كل النماذج مع البحث والتصفية ومتابعة التقدّم.
 - [فهرس النماذج](__SITE_URL__forms.html): عناوين النماذج كلها في صفحة واحدة ثابتة، مع تمييز «الأكثر تكرارًا».
-- [عن المنصة](__SITE_URL__about.html): طريقة الاستخدام، وكلمة مرور النماذج، وأسئلة شائعة.
+- [عن المنصة](__SITE_URL__about.html): طريقة الاستخدام، وحلّ النموذج داخل الموقع، وأسئلة شائعة.
 - [النسخة الكاملة لهذا الملف](__SITE_URL__llms-full.txt): هذا الملخّص مع الأسئلة الشائعة وقائمة عناوين النماذج كلها.
 
 ## ملاحظات
@@ -46,9 +46,10 @@
 
 Al-Manar ("المنار") is an Arabic-language study site that publishes 316 free online practice
 forms for the verbal section of Saudi Arabia's General Aptitude Test (Qudurat / GAT),
-mostly 13 questions each, 2 to 16 in a few, 4027 in total. The forms are compiled by Muhammad Dawood (الأستاذ محمد داود), a Qudurat
-trainer, and are hosted on Google Forms; each form asks for a password on its first page. No
-sign-up is required, progress is stored in the student's own browser, and the site is not
+mostly 13 questions each, 2 to 16 in a few, 3829 in total. The forms are compiled by Muhammad Dawood (الأستاذ محمد داود), a Qudurat
+trainer, and are taken inside the site itself: the student writes his full name, then answers
+question by question. No sign-up is required, progress is stored in the student's own browser,
+and the site is not
 affiliated with, employed by or endorsed by the National Center for Assessment (Qiyas). Last
 updated 2026-11-23. Of those, 158 are flagged as the passages that recur most often in the real
 exam ("الأكثر تكرارًا"); the site filters to them alone at ?key=1.

@@ -10,6 +10,8 @@
  *   for the student's name and nothing else, and every part of the quiz works.
  */
 export const CONFIG = {
+  // اتركه فارغًا: المشاركة تذهب إلى قائمة المشاركة في الجهاز. ضع رقمًا دوليًا (بلا +) لفتح واتساب مباشرة.
+  whatsappNumber: '',
   sheetEndpoint: '',
   ingestToken: '',
   googleClientId: '',

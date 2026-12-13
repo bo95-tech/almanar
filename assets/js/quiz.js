@@ -322,15 +322,32 @@ function paintProgress() {
 function resultMessage() {
   const name = state.attempt?.name || '';
   const grade = state.grade;
-  const lines = [`نتيجتي في «المنار» — ${state.model.title}`];
-  if (name) lines.push(`الاسم: ${name}`);
-  if (grade) {
-    lines.push(`الدرجة: ${grade.score} من ${grade.total}`);
-    lines.push(grade.wrong.length ? `الأسئلة الخطأ: ${grade.wrong.join('، ')}` : 'لا أسئلة خطأ');
-  } else {
-    lines.push('لم يُصحَّح آليًا: لا يوجد مفتاح لهذا النموذج بعد.');
+  const keys = state.keys || {};
+  const questions = state.model.questions;
+  const answers = state.attempt.answers;
+
+  const head = [
+    name || 'طالب',
+    state.model.title,
+    grade ? `${grade.score} من ${grade.total}` : 'مراجعة ذاتية (لا مفتاح لهذا النموذج)',
+  ].join(' · ');
+
+  const lines = [head];
+  const wrong = grade ? grade.wrong : [];
+  if (wrong.length) {
+    lines.push('');
+    for (const number of wrong.slice(0, 10)) {
+      const question = questions[number - 1];
+      const chosen = answers[number - 1];
+      const correct = keys[number - 1];
+      lines.push(`س${number}: ${question.q}`);
+      lines.push(`إجابتك: ${chosen === undefined ? 'لم تُجب' : question.o[chosen]}`);
+      if (correct !== undefined && correct !== null) lines.push(`الصحيح: ${question.o[correct]}`);
+    }
+    if (wrong.length > 10) lines.push(`و${wrong.length - 10} سؤالًا آخر في صفحة النتيجة.`);
   }
-  lines.push(location.href);
+  lines.push('');
+  lines.push('المنار — نماذج تجميعات اللفظي، الأستاذ محمد داود');
   return lines.join('\n');
 }
 
@@ -360,6 +377,17 @@ async function copyText(text) {
 async function shareResult() {
   const text = resultMessage();
   ui.shareStatus.hidden = false;
+
+  // A configured number opens WhatsApp directly with the text ready to send.
+  if (CONFIG.whatsappNumber) {
+    const digits = String(CONFIG.whatsappNumber).replace(/[^\d]/g, '');
+    if (digits) {
+      window.open(`https://wa.me/${digits}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      ui.shareStatus.textContent = 'فُتح واتساب بنص النتيجة، أرسله من هناك.';
+      return;
+    }
+  }
+
   if (navigator.share) {
     try {
       await navigator.share({ title: 'نتيجتي في المنار', text });
@@ -512,6 +540,7 @@ async function finishAttempt() {
 
   await Remote.flush();
   const keys = await Keys.forModel(state.model.id).catch(() => null);
+  state.keys = keys;
   state.grade = Keys.grade(keys, state.attempt.answers, state.model.questions.length);
   if (state.grade) {
     state.attempt.score = state.grade.score;
@@ -679,6 +708,7 @@ async function boot() {
       if (saved.finishedAt) {
         // Reopening a finished attempt shows the same grade it got the first time.
         const keys = await Keys.forModel(state.model.id).catch(() => null);
+        state.keys = keys;
         state.grade = Keys.grade(keys, saved.answers, state.model.questions.length);
         renderFinish();
         return;

@@ -31,6 +31,7 @@ const store = {
 const state = {
   attempts: [],
   keys: {},
+  keysLoaded: false,
   models: [],
   filterModel: '',
   filterStudent: '',
@@ -251,6 +252,15 @@ function renderKeyPicker() {
   );
 }
 
+/** The keys the site ships with, so the editor always starts from what is live. */
+async function loadLocalKeys() {
+  if (state.keysLoaded) return;
+  state.keysLoaded = true;
+  state.keys = await fetch(new URL('../../data/keys.json', import.meta.url))
+    .then((response) => (response.ok ? response.json() : {}))
+    .catch(() => ({}));
+}
+
 async function loadKeyEditor() {
   const id = ui.keyModel.value;
   if (!id) {
@@ -259,6 +269,7 @@ async function loadKeyEditor() {
   }
   ui.keyEditor.textContent = 'جارٍ تحميل الأسئلة…';
   try {
+    await loadLocalKeys();
     const model = await fetch(new URL(`../../data/models/${encodeURIComponent(id)}.json`, import.meta.url)).then((r) =>
       r.json(),
     );
@@ -304,14 +315,11 @@ async function saveKey() {
     message('لم تحدد أي إجابة صحيحة.', 'error');
     return;
   }
-  message('جارٍ الحفظ…');
-  const sent = await post({ kind: 'key', model: id, keys });
-  if (!sent) {
-    message('تعذّر الإرسال. تحقّق من الاتصال ثم أعد المحاولة.', 'error');
-    return;
-  }
-  await load();
-  message(`حُفظ مفتاح النموذج ${id}: ${Object.keys(keys).length} سؤالًا.`);
+  state.keys[id] = keys;
+  message(
+    `حُفظ المفتاح في هذه الصفحة: ${Object.keys(keys).length} سؤالًا للنموذج ${id}. ` +
+      'نزّل الملف وضعه في المستودع باسم data/keys.json ليصبح التصحيح به على الموقع.',
+  );
 }
 
 /* -------------------------------------------------------------------------- */
@@ -354,6 +362,15 @@ async function boot() {
   });
   ui.keyModel.addEventListener('change', loadKeyEditor);
   $('#saveKey').addEventListener('click', saveKey);
+  $('#downloadKeys').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(state.keys, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = Object.assign(document.createElement('a'), { href: url, download: 'keys.json' });
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  });
 
   if (state.endpoint && state.token) load();
   else message('أدخل عنوان الخدمة ورمز الإدارة ثم اضغط «عرض النتائج».');

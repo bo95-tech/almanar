@@ -75,14 +75,6 @@ function doGet(e) {
 
   if (!isAdmin && !isIngest) return out_({ ok: false, error: 'forbidden' }, p.callback);
 
-  // Grading happens here, in the Sheet, so the key never reaches the page.
-  if (p.mode === 'grade' && p.model) {
-    return out_(grade_(String(p.model), safeParse_(p.answers || '{}')), p.callback);
-  }
-  if (p.mode === 'keys' && p.model) {
-    if (!isAdmin) return out_({ ok: false, error: 'forbidden' }, p.callback);
-    return out_({ ok: true, keys: readKeys_(String(p.model)) }, p.callback);
-  }
   if (!isAdmin) return out_({ ok: false, error: 'forbidden' }, p.callback);
 
   return out_({ ok: true, attempts: readAttempts_(), keys: readAllKeys_() }, p.callback);
@@ -130,9 +122,10 @@ function appendAttempt_(attempt) {
     var answers = attempt.answers || {};
     var marks = attempt.selfMarks || {};
     var total = Number(attempt.total || Object.keys(answers).length || 0);
-    var graded = grade_(String(attempt.modelId || ''), answers, total);
-    var score = graded.graded ? graded.score : null;
-    var wrong = graded.wrong || [];
+    // The key lives in the site (data/keys.json); the attempt arrives with the
+    // score the page computed from it, and the row records that as-is.
+    var score = attempt.score === undefined || attempt.score === null ? null : Number(attempt.score);
+    var wrong = Array.isArray(attempt.wrong) ? attempt.wrong : [];
 
     var row = [
       new Date(),

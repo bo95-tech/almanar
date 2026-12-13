@@ -110,43 +110,41 @@ const Remote = {
     });
   },
 
-  /** Grading is asked of the Sheet, so the key never reaches this page. */
-  grade(modelId, answers, total) {
-    if (!this.enabled) return Promise.resolve(null);
-    const url =
-      `${CONFIG.sheetEndpoint}?mode=grade&token=${encodeURIComponent(CONFIG.ingestToken)}` +
-      `&model=${encodeURIComponent(modelId)}&answers=${encodeURIComponent(JSON.stringify(answers))}` +
-      `&total=${encodeURIComponent(total)}`;
-    return jsonp(url).catch(() => null);
+};
+
+/**
+ * Grading is local: the teacher's keys live in data/keys.json next to the model
+ * data, so a finished attempt needs no round trip. No key for this model means
+ * no score - never a made-up one.
+ */
+const Keys = {
+  cache: null,
+  async forModel(modelId) {
+    if (this.cache === null) {
+      this.cache = await fetch(new URL('../../data/keys.json', import.meta.url))
+        .then((response) => (response.ok ? response.json() : {}))
+        .catch(() => ({}));
+    }
+    return this.cache?.[modelId] ?? null;
+  },
+  grade(keys, answers, total) {
+    if (!keys) return null;
+    let score = 0;
+    const wrong = [];
+    let graded = 0;
+    for (let index = 0; index < total; index += 1) {
+      const correct = keys[index];
+      if (correct === undefined || correct === null) continue;
+      graded += 1;
+      if (answers[index] === undefined) wrong.push(index + 1);
+      else if (Number(answers[index]) === Number(correct)) score += 1;
+      else wrong.push(index + 1);
+    }
+    if (!graded) return null;
+    return { graded: true, score, total: graded, wrong };
   },
 };
 
-/** JSONP: the endpoint is cross-origin and answers with a callback when asked. */
-function jsonp(url) {
-  return new Promise((resolve, reject) => {
-    const name = `almanarCb${Math.random().toString(36).slice(2)}`;
-    const script = document.createElement('script');
-    const cleanup = () => {
-      delete window[name];
-      script.remove();
-      clearTimeout(timer);
-    };
-    const timer = setTimeout(() => {
-      cleanup();
-      reject(new Error('timeout'));
-    }, 9000);
-    window[name] = (data) => {
-      cleanup();
-      resolve(data);
-    };
-    script.onerror = () => {
-      cleanup();
-      reject(new Error('jsonp'));
-    };
-    script.src = `${url}&callback=${name}`;
-    document.head.append(script);
-  });
-}
 
 const Attempts = {
   key(studentId, modelId) {
@@ -367,8 +365,7 @@ function renderFinish() {
     ui.tally.innerHTML =
       `درجتك من مفاتيح الأستاذ: <b>${grade.score}</b> من ${grade.total}` +
       (grade.wrong?.length ? ` · الأسئلة الخطأ: ${grade.wrong.join('، ')}` : ' · لا أخطاء');
-    ui.note.textContent =
-      'صُحّح هذا النموذج على مفاتيح الإجابة المحفوظة عند الأستاذ، ولم يُحمّل المفتاح إلى هذه الصفحة.';
+    ui.note.textContent = 'صُحّح هذا النموذج على مفاتيح الإجابة التي وضعها الأستاذ لهذا النموذج.';
     return;
   }
 
@@ -377,9 +374,8 @@ function renderFinish() {
   const incorrect = values.filter((v) => v === 'wrong').length;
   const open = questions.length - right - incorrect;
   ui.tally.innerHTML = `تقييمك لنفسك: <b>${right}</b> صحيح · <b>${incorrect}</b> خطأ · ${open} بلا حكم`;
-  ui.note.textContent = Remote.enabled
-    ? 'لم تُحفظ مفاتيح لهذا النموذج عند الأستاذ بعد، فلا يحسب الموقع درجة من عنده. تقييمك هنا لنفسك، والدرجة النهائية من الأستاذ.'
-    : 'الموقع لا يحمل مفتاح الإجابة: هذه النماذج ليست اختبارات مصحّحة آليًا. تقييمك هنا لنفسك، والدرجة النهائية من الأستاذ.';
+  ui.note.textContent =
+    'لم يضع الأستاذ مفتاحًا لهذا النموذج بعد، فلا يحسب الموقع درجة من عنده. تقييمك هنا لنفسك، والدرجة النهائية من الأستاذ.';
 }
 
 /* -------------------------------------------------------------------------- */
@@ -430,10 +426,11 @@ async function finishAttempt() {
   ui.tally.textContent = 'جارٍ إرسال النتيجة…';
 
   await Remote.flush();
-  const grade = await Remote.grade(state.model.id, state.attempt.answers, state.model.questions.length);
-  state.grade = grade && grade.graded ? grade : null;
+  const keys = await Keys.forModel(state.model.id).catch(() => null);
+  state.grade = Keys.grade(keys, state.attempt.answers, state.model.questions.length);
   if (state.grade) {
     state.attempt.score = state.grade.score;
+    state.attempt.wrong = state.grade.wrong;
     save();
     Remote.queue(state.attempt);
     await Remote.flush();

@@ -236,8 +236,8 @@
         <section class="quiz-card" aria-labelledby="keysTitle">
           <h2 id="keysTitle">مفاتيح الإجابة</h2>
           <p class="quiz-lead">
-            اختر النموذج، ثم حدّد الإجابة الصحيحة لكل سؤال. المفتاح يُحفظ في الشيت، والتصحيح يحدث
-            هناك — لا يُحمّل المفتاح إلى صفحة الطالب.
+            اختر النموذج، ثم حدّد الإجابة الصحيحة لكل سؤال. المفتاح يُحفظ في ملف data/keys.json
+            داخل الموقع، والتصحيح يحدث في صفحة الطالب من ذلك الملف.
           </p>
           <div class="quiz-field">
             <label for="keyModel">النموذج</label>
@@ -246,6 +246,7 @@
           <div class="admin-keys" id="keyEditor"></div>
           <div class="quiz-actions">
             <button type="button" class="btn btn--primary" id="saveKey">حفظ المفتاح</button>
+            <button type="button" class="btn btn--secondary" id="downloadKeys">تنزيل data/keys.json</button>
           </div>
         </section>
       </section>
